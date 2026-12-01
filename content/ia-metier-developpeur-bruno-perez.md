@@ -9,12 +9,6 @@ L'IA va-t-elle tuer le métier de développeur ? Pas encore. Mais le métier tel
 
 On parle des software factories, des vibe coders, des compétences qui restent quand le code est « résolu », de la charge mentale de ceux qui orchestrent des agents, du paradoxe de Jevons, de la culture « AI-pilled » de la Silicon Valley, de la dépendance aux fournisseurs d'IA et des harness.
 
-Rejoins le Discord : [https://generationia.xyz/discord](https://generationia.xyz/discord)
-
-Me contacter : [https://guillaumegay.pro](https://guillaumegay.pro)
-
-Réserver un appel gratuit de 20 min : [https://calendar.app.google/3E2Xf1vQtdY3vbE38](https://calendar.app.google/3E2Xf1vQtdY3vbE38)
-
 *Transcription brute générée automatiquement par Whisper — peut contenir des imprécisions.*
 
 ---
