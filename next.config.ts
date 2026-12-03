@@ -7,7 +7,7 @@ const nextConfig: NextConfig = {
     return [
       {
         source: "/discord",
-        destination: "https://discord.com/invite/Amv8m4hWf",
+        destination: "https://discord.com/invite/4h9xuNcaAH",
         permanent: false,
       },
     ];
