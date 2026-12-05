@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   title: "Partenariats",
   description: DESCRIPTION,
   alternates: alternatesFor("/partenariats"),
-  openGraph: { title: `Partenariats — ${SITE_NAME}`, description: DESCRIPTION, url: "/partenariats", images: ["/cover.jpg"] },
+  openGraph: { title: `Partenariats — ${SITE_NAME}`, description: DESCRIPTION, url: "/partenariats", images: ["/og.jpg"] },
 };
 
 const fmt = (n: number) => n.toLocaleString("fr-FR").replace(/ /g, " ");

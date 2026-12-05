@@ -31,14 +31,14 @@ export const metadata: Metadata = {
       "Le podcast francophone sur l'intelligence artificielle générative",
     type: "website",
     locale: "fr_FR",
-    images: [{ url: "/cover.jpg", width: 600, height: 600 }],
+    images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "Génération IA, le podcast francophone sur l'IA" }],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "Génération IA",
     description:
       "Le podcast francophone sur l'intelligence artificielle générative",
-    images: ["/cover.jpg"],
+    images: ["/og.jpg"],
   },
 };
 

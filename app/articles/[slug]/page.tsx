@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const ep = getEpisode(slug);
   if (!ep) return {};
   const description = ep.summary || `Transcription de l'épisode "${ep.title}" du podcast ${SITE_NAME}.`;
-  const image = ep.youtubeId ? thumbnailOf(ep, "maxres") : "/cover.jpg";
+  const image = ep.youtubeId ? thumbnailOf(ep, "maxres") : "/og.jpg";
   return {
     title: ep.title,
     description,
@@ -36,10 +36,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       siteName: SITE_NAME,
       locale: "fr_FR",
       publishedTime: ep.date,
-      images: [ep.youtubeId ? { url: image, width: 1280, height: 720 } : { url: image, width: 600, height: 600 }],
+      images: [ep.youtubeId ? { url: image, width: 1280, height: 720 } : { url: image, width: 1200, height: 630 }],
     },
     twitter: {
-      card: ep.youtubeId ? "summary_large_image" : "summary",
+      card: "summary_large_image",
       title: ep.title,
       description,
       images: [image],
