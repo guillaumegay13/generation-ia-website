@@ -6,8 +6,8 @@ import CopyEmail from "../components/CopyEmail";
 import Footer from "../components/Footer";
 import TopBar from "../components/TopBar";
 import { wrapClass } from "../components/ui";
-import { AUDIENCE, GUESTS, HEATMAP, KEY_STATS, MONTHLY, STATS_DATE, TOP_SHORTS } from "@/lib/partners";
-import { CONTACT_EMAIL, HOST_NAME, SITE_NAME, alternatesFor } from "@/lib/site";
+import { AUDIENCE, GUESTS, HEATMAP } from "@/lib/partners";
+import { CONTACT_EMAIL, DOWNLOADS, HOST_NAME, SITE_NAME, alternatesFor } from "@/lib/site";
 
 const DESCRIPTION =
   "Sponsoriser Génération IA ou proposer un invité : audience, chiffres et contact du podcast francophone sur l'IA générative.";
@@ -19,7 +19,6 @@ export const metadata: Metadata = {
   openGraph: { title: `Partenariats — ${SITE_NAME}`, description: DESCRIPTION, url: "/partenariats", images: ["/og.jpg"] },
 };
 
-const fmt = (n: number) => n.toLocaleString("fr-FR").replace(/ /g, " ");
 const mailto = (subject: string) => `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}`;
 
 const btn =
@@ -43,34 +42,6 @@ function Block({ kicker, title, sub, id, first, children }: {
       {sub && <p className="mb-8 max-w-[60ch] leading-relaxed text-subdued">{sub}</p>}
       {children}
     </section>
-  );
-}
-
-function GrowthChart() {
-  const max = Math.max(...MONTHLY.map((m) => m.value));
-  const last = MONTHLY[MONTHLY.length - 1];
-  return (
-    <div className={`${panel} mb-3 sm:p-[22px]`}>
-      <div className="mb-8 flex items-start justify-between gap-4">
-        <div>
-          <b className="block font-display text-5xl leading-none font-normal">{fmt(last.value)}</b>
-          <span className="text-sm text-subdued">écoutes en octobre</span>
-        </div>
-        <span className="rounded-full bg-accent/14 px-3 py-1.5 text-[13px] font-extrabold text-accent">×2 vs juillet</span>
-      </div>
-      <div className="grid h-[180px] grid-cols-6 items-end gap-2 sm:gap-3">
-        {MONTHLY.map((m, i) => (
-          <div key={m.month} className="flex h-full flex-col items-center justify-end gap-2">
-            <span className="text-[11px] font-bold sm:text-xs">{fmt(m.value)}</span>
-            <i
-              className={`block w-full max-w-[72px] rounded-t-md rounded-b-xs ${i === MONTHLY.length - 1 ? "bg-accent" : "bg-[#5a4a33]"}`}
-              style={{ height: Math.round((m.value / max) * 120) }}
-            />
-            <em className="text-xs text-subdued not-italic">{m.month}</em>
-          </div>
-        ))}
-      </div>
-    </div>
   );
 }
 
@@ -132,57 +103,17 @@ export default function Partenariats() {
       </section>
 
       <main className={wrapClass}>
-        <Block
-          first
-          kicker="En chiffres"
-          title="Une audience qui grandit chaque mois depuis l'été."
-          sub="Écoutes du podcast par mois, toutes plateformes (Spotify, Apple Podcasts, Deezer…)."
-        >
-          <GrowthChart />
-          <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
-            {KEY_STATS.map((s) => (
-              <div key={s.label} className="rounded-xl bg-surface px-4 py-5 sm:px-5 sm:py-[22px]">
-                <b className="block font-display text-4xl leading-none font-normal sm:text-[44px]">
-                  {s.value}
-                  {s.unit && <small className="ml-0.5 text-[.55em] text-accent">{s.unit}</small>}
-                </b>
-                <span className="mt-2.5 block text-sm leading-snug text-subdued">{s.label}</span>
-              </div>
-            ))}
+        <Block first kicker="En chiffres">
+          <div className={`${panel} flex flex-col gap-3 sm:flex-row sm:items-end sm:gap-6 sm:p-8`}>
+            <b className="font-display text-[clamp(64px,12vw,120px)] leading-[.9] font-normal">
+              {DOWNLOADS}
+              <span className="text-accent">+</span>
+            </b>
+            <span className="max-w-[34ch] pb-1 text-lg leading-snug text-subdued">
+              téléchargements depuis le lancement, sur Spotify, Apple Podcasts, Deezer et toutes les applications de
+              podcast.
+            </span>
           </div>
-          <div className={`${panel} mt-3`}>
-            <div className="mb-3.5 flex justify-between text-sm">
-              <b>Les Shorts qui ont le plus tourné</b>
-              <span className="text-faint">YouTube</span>
-            </div>
-            <div className="grid gap-3 md:grid-cols-3">
-              {TOP_SHORTS.map((s) => (
-                <a
-                  key={s.id}
-                  href={`https://youtube.com/shorts/${s.id}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="grid grid-cols-[54px_1fr] items-center gap-3 rounded-lg p-1.5 transition-colors hover:bg-surface-hover"
-                >
-                  <Image
-                    src={`https://i.ytimg.com/vi/${s.id}/hqdefault.jpg`}
-                    alt=""
-                    width={54}
-                    height={96}
-                    className="h-24 w-[54px] rounded-md object-cover"
-                  />
-                  <div>
-                    <b className="line-clamp-3 text-[13px] leading-snug">{s.title}</b>
-                    <span className="mt-1.5 block text-[13px] font-extrabold text-accent">{fmt(s.views)} vues</span>
-                  </div>
-                </a>
-              ))}
-            </div>
-          </div>
-          <p className="mt-3.5 text-xs text-faint">
-            Sources : RSS.com et YouTube, relevés le {STATS_DATE}. « Écoutes » = téléchargements comptés par RSS.com ; vues
-            YouTube = vues des vidéos publiées sur les 90 derniers jours.
-          </p>
         </Block>
 
         <Block

@@ -1,34 +1,5 @@
-// Figures for /partenariats. Sources: RSS.com exports + dashboard, YouTube Data API.
-// Update STATS_DATE when you refresh the numbers.
-
-export const STATS_DATE = "5 novembre 2026";
-
-/** Podcast downloads per month (RSS.com). The last bar is highlighted. */
-export const MONTHLY = [
-  { month: "mai", value: 3933 },
-  { month: "juin", value: 5179 },
-  { month: "juil.", value: 3799 },
-  { month: "août", value: 5627 },
-  { month: "sept.", value: 7137 },
-  { month: "oct.", value: 7587 },
-];
-
-export const KEY_STATS: { value: string; unit?: string; label: string }[] = [
-  { value: "54 000", label: "écoutes et vues sur 90 jours, podcast + YouTube" },
-  { value: "5 558", label: "auditeurs uniques en octobre" },
-  { value: "34 000", label: "vues YouTube sur 90 jours, portées par les Shorts" },
-  { value: "42 000", label: "écoutes depuis le lancement, sur 29 épisodes" },
-  { value: "78", unit: "%", label: "de l'audience en France, 94 % dans des pays francophones" },
-  { value: "93", unit: "%", label: "d'écoute sur mobile : transports, sport, voiture" },
-  { value: "6 000", label: "écoutes sur l'épisode le plus écouté, consacré à Claude Code" },
-  { value: "~1 h", label: "par épisode avec invité : une attention longue, rare en publicité" },
-];
-
-export const TOP_SHORTS = [
-  { id: "L6fC4IX7wjQ", title: "10 000 agents en 88 heures : OpenAI a grillé tout le monde", views: 3810 },
-  { id: "pyVMcuio3mc", title: "3 ans de thèse… faits en 2 jours par l'IA", views: 3579 },
-  { id: "t-ALNOf42t4", title: "2 décisions de carrière en 30 ans… 5 avant 30 ans", views: 2145 },
-];
+// Content for /partenariats. The download total is DOWNLOADS in lib/site.ts.
+// Audience profile: RSS.com exports + dashboard.
 
 export const GUESTS = [
   { name: "Christophe Aulnette", role: "Ex-PDG de Microsoft France · investisseur chez Seven2", episode: "Ton job remplacé par l'IA ? Comment te protéger", slug: "job-remplace-ia-christophe-aulnette", yt: "VAGwFipj-o4" },
