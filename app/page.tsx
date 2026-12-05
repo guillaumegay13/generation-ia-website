@@ -7,7 +7,8 @@ import PlatformLinks, { BrandMark, COMMUNITY } from "./components/PlatformLinks"
 import TopBar from "./components/TopBar";
 import { pillClass, playButtonClass, wrapClass } from "./components/ui";
 import { formatDate, formatDuration, getAllEpisodes, thumbnailOf, type Episode } from "@/lib/episodes";
-import { HOST_GITHUB, HOST_LINKEDIN, HOST_NAME, HOST_X, RSS_URL, SITE_DESCRIPTION, SITE_NAME, SITE_URL, jsonLd } from "@/lib/site";
+import { FAQ } from "@/lib/faq";
+import { DOWNLOADS, HOST_GITHUB, HOST_LINKEDIN, HOST_NAME, HOST_X, RSS_URL, SITE_DESCRIPTION, SITE_NAME, SITE_TAGLINE, SITE_URL, jsonLd } from "@/lib/site";
 import { PLATFORMS } from "./components/PlatformLinks";
 
 const ABOUT = SITE_DESCRIPTION;
@@ -73,28 +74,66 @@ export default function Home() {
   const hostLinks = [community("LinkedIn"), community("GitHub"), community("X")];
   const hours = Math.round(episodes.reduce((sum, e) => sum + e.durationMin, 0) / 60);
 
-  const series = {
+  const host = {
+    "@type": "Person",
+    "@id": `${SITE_URL}/#host`,
+    name: HOST_NAME,
+    jobTitle: "Consultant indépendant en intelligence artificielle",
+    sameAs: [HOST_LINKEDIN, HOST_GITHUB, HOST_X],
+  };
+  const graph = {
     "@context": "https://schema.org",
-    "@type": "PodcastSeries",
-    name: SITE_NAME,
-    description: SITE_DESCRIPTION,
-    url: SITE_URL,
-    image: `${SITE_URL}/cover.jpg`,
-    inLanguage: "fr-FR",
-    webFeed: RSS_URL,
-    author: { "@type": "Person", name: HOST_NAME, sameAs: [HOST_LINKEDIN, HOST_GITHUB, HOST_X] },
-    sameAs: [...PLATFORMS, ...socials].map((p) => p.url),
-    episode: episodes.slice(0, 10).map((e) => ({
-      "@type": "PodcastEpisode",
-      name: e.title,
-      url: `${SITE_URL}/articles/${e.slug}`,
-      datePublished: e.date,
-    })),
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": `${SITE_URL}/#website`,
+        url: SITE_URL,
+        name: SITE_NAME,
+        inLanguage: "fr-FR",
+        publisher: { "@id": `${SITE_URL}/#host` },
+      },
+      host,
+      {
+        "@type": "PodcastSeries",
+        "@id": `${SITE_URL}/#podcast`,
+        name: SITE_NAME,
+        description: `${SITE_TAGLINE} ${SITE_DESCRIPTION}`,
+        url: SITE_URL,
+        image: `${SITE_URL}/cover.jpg`,
+        inLanguage: "fr-FR",
+        genre: ["Technologie", "Intelligence artificielle"],
+        startDate: episodes[episodes.length - 1]?.date,
+        numberOfEpisodes: episodes.length,
+        webFeed: RSS_URL,
+        author: { "@id": `${SITE_URL}/#host` },
+        sameAs: [...PLATFORMS, ...socials].map((p) => p.url),
+        interactionStatistic: {
+          "@type": "InteractionCounter",
+          interactionType: "https://schema.org/ListenAction",
+          userInteractionCount: Number(DOWNLOADS.replace(/\D/g, "")),
+        },
+        episode: episodes.slice(0, 10).map((e) => ({
+          "@type": "PodcastEpisode",
+          name: e.title,
+          url: `${SITE_URL}/articles/${e.slug}`,
+          datePublished: e.date,
+        })),
+      },
+      {
+        "@type": "FAQPage",
+        "@id": `${SITE_URL}/#faq`,
+        mainEntity: FAQ.map((f) => ({
+          "@type": "Question",
+          name: f.q,
+          acceptedAnswer: { "@type": "Answer", text: f.a },
+        })),
+      },
+    ],
   };
 
   return (
     <div className="flex min-h-full flex-col">
-      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(series)} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(graph)} />
       <TopBar />
       <Hero
         cover="/cover.jpg"
@@ -142,7 +181,7 @@ export default function Home() {
           </div>
         </div>
 
-        <div className="grid gap-6 pb-20 md:grid-cols-[minmax(0,1fr)_300px] md:gap-12">
+        <div className="grid gap-6 pb-14 md:grid-cols-[minmax(0,1fr)_300px] md:gap-12">
           <section>
             <h2 className="mt-2 mb-3 text-2xl font-bold tracking-tight">Tous les épisodes</h2>
             <ol>
@@ -217,6 +256,30 @@ export default function Home() {
             </div>
           </aside>
         </div>
+
+        <section id="faq" className="scroll-mt-20 border-t border-line pt-10 pb-20">
+          <h2 className="mb-4 text-2xl font-bold tracking-tight">Questions fréquentes</h2>
+          <div className="grid gap-x-12 md:grid-cols-2">
+            {FAQ.map((f) => (
+              <div key={f.q} className="border-b border-line py-4">
+                <h3 className="mb-1.5 font-bold">{f.q}</h3>
+                <p className="text-sm leading-relaxed text-subdued">
+                  {f.a.includes("page Partenariats") ? (
+                    <>
+                      {f.a.replace("page Partenariats.", "")}
+                      <Link href="/partenariats" className="font-bold text-foreground underline underline-offset-2">
+                        page Partenariats
+                      </Link>
+                      .
+                    </>
+                  ) : (
+                    f.a
+                  )}
+                </p>
+              </div>
+            ))}
+          </div>
+        </section>
       </div>
 
       <Footer />

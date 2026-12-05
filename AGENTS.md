@@ -10,15 +10,21 @@ Each episode is one file in `content/<slug>.md`. The homepage list and the artic
 
 - Frontmatter: `title`, `date` (`YYYY-MM-DD`), `duration` (minutes, from the RSS `itunes:duration`), `description`.
 - Body: the intro (shown on the page; its first paragraph becomes the meta description and the homepage summary), then `---`, then `## Transcription` and the transcript (collapsed on the page, still in the HTML for SEO).
+- Every episode gets two sections in the intro, after the description paragraphs and before the link/CTA lines, written from the transcript (they are what ChatGPT, Perplexity and Google quote):
+  - `## Ce qu'il faut retenir`: 5–7 one-line bullets `- **Label** : fait précis`, with names, figures and tools actually said, opinions attributed ("selon <invité>…"). Leave out anything doubtful from the Whisper transcript.
+  - `## Questions abordées`: 4–6 bullets, each a question a listener would type into ChatGPT or Google, ending with "?".
+  The bullets also feed the episode JSON-LD (`abstract`), `/llms-full.txt` and the "À écouter ensuite" links.
 - YouTube link: add the slug to `app/youtube.tsx`. Without one, the page shows the cover and no player.
-- A guest is detected from a title ending in `avec <Nom>` or `(<Nom>)`.
+- A guest is detected from `avec <Prénom Nom>` in the title (capitalized name; "avec un agent IA" is not a guest).
 
 ## SEO
 
 - Site constants (URL, RSS feed, host, description) live in `lib/site.ts`; don't hardcode them in pages.
-- `app/robots.ts`, `app/sitemap.ts` and `app/llms.txt/route.ts` (the LLM index at `/llms.txt`) are generated from the episodes; nothing to update by hand.
+- `app/robots.ts`, `app/sitemap.ts`, `app/llms.txt/route.ts` (the LLM index at `/llms.txt`) and `app/llms-full.txt/route.ts` (every intro, key point and transcript at `/llms-full.txt`) are generated from the episodes; nothing to update by hand. `robots.ts` names the AI crawlers (OAI-SearchBot, GPTBot, PerplexityBot, ClaudeBot…) explicitly: keep them allowed.
+- Audience figures shown site-wide (banner, FAQ, llms.txt, JSON-LD) come from `DOWNLOADS` in `lib/site.ts`; update it at each milestone. The homepage FAQ lives in `lib/faq.ts` (also sent as `FAQPage` JSON-LD).
+- After a deploy that adds or changes pages, run `npm run indexnow` (or `npm run indexnow -- /articles/<slug>`): it pings IndexNow, which feeds Bing and therefore ChatGPT search. The key file is `public/<INDEXNOW_KEY>.txt`.
 - Every page sets `alternates: alternatesFor(path)` (canonical URL + RSS feed link). A page's `alternates` replaces the layout's, so always go through this helper.
-- JSON-LD: `PodcastSeries` on the homepage, `PodcastEpisode` (+ `VideoObject` when there is a YouTube video) on episode pages. Serialize with `jsonLd()`.
+- JSON-LD: a `@graph` with `WebSite`, `Person` (host), `PodcastSeries` and `FAQPage` on the homepage; `PodcastEpisode` (+ `VideoObject` when there is a YouTube video) and `BreadcrumbList` on episode pages. Serialize with `jsonLd()`.
 
 ## Short links
 
