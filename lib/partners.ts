@@ -1,6 +1,24 @@
 // Content for /partenariats. The download total is DOWNLOADS in lib/site.ts.
 // Audience profile: RSS.com exports + dashboard.
 
+/** Sponsoring formats, shown on /partenariats and in the media kit. Prices are sent on request. */
+export const FORMATS = [
+  {
+    name: "Message lu",
+    body: "Environ 60 secondes lues par Guillaume dans l'épisode, écrites avec vous dans le ton du podcast. Le message reste dans l'épisode, qui continue d'être écouté des mois après sa sortie.",
+  },
+  {
+    name: "Épisode partenaire",
+    body: "Un épisode construit autour de votre expertise, avec un expert de votre équipe au micro. Le partenariat est annoncé clairement aux auditeurs.",
+  },
+  {
+    name: "Partenariat de saison",
+    body: "Votre message sur une série d'épisodes, avec une mention dans les descriptions et sur le site. Le format le plus efficace pour installer une marque.",
+  },
+];
+
+export const MEDIA_KIT_URL = "/media-kit-generation-ia.pdf";
+
 export const GUESTS = [
   { name: "Christophe Aulnette", role: "Ex-PDG de Microsoft France · investisseur chez Seven2", episode: "Ton job remplacé par l'IA ? Comment te protéger", slug: "job-remplace-ia-christophe-aulnette", yt: "VAGwFipj-o4" },
   { name: "Laurent Daudet", role: "Directeur exécutif de l'IA à l'ENS · cofondateur de LightOn", episode: "L'IA bouleverse la recherche", slug: "ia-bouleverse-recherche-laurent-daudet", yt: "8hwsQsmQ_1o" },

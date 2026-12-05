@@ -6,7 +6,7 @@ import CopyEmail from "../components/CopyEmail";
 import Footer from "../components/Footer";
 import TopBar from "../components/TopBar";
 import { wrapClass } from "../components/ui";
-import { AUDIENCE, GUESTS, HEATMAP } from "@/lib/partners";
+import { AUDIENCE, FORMATS, GUESTS, HEATMAP, MEDIA_KIT_URL } from "@/lib/partners";
 import { CONTACT_EMAIL, DOWNLOADS, HOST_NAME, SITE_NAME, alternatesFor } from "@/lib/site";
 
 const DESCRIPTION =
@@ -97,7 +97,7 @@ export default function Partenariats() {
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <a href="#contact" className={btnPrimary}>Devenir sponsor</a>
-            <a href="#contact" className={btnGhost}>Proposer un invité</a>
+            <Link href="/media-kit" className={btnGhost}>Voir le media kit</Link>
           </div>
         </div>
       </section>
@@ -147,10 +147,20 @@ export default function Partenariats() {
         </Block>
 
         <Block
-          kicker="Ce qu'on peut faire ensemble"
-          title="Un format à définir ensemble."
-          sub="Message lu par Guillaume dans un épisode, épisode construit autour de votre expertise, partenariat sur une saison : on choisit ensemble ce qui sert le mieux vos objectifs. Les messages restent dans l'épisode, qui continue d'être écouté après sa sortie."
-        />
+          kicker="Formats"
+          title="Trois façons de travailler ensemble."
+          sub="Tarifs sur demande, selon le format et la durée. Chaque partenariat est annoncé clairement aux auditeurs."
+        >
+          <div className="grid gap-3 md:grid-cols-3">
+            {FORMATS.map((f, i) => (
+              <div key={f.name} className={`${panel} sm:p-6`}>
+                <span className="font-display text-3xl leading-none text-accent">{String(i + 1).padStart(2, "0")}</span>
+                <h3 className="mt-3 mb-2 text-lg font-extrabold">{f.name}</h3>
+                <p className="text-sm leading-relaxed text-subdued">{f.body}</p>
+              </div>
+            ))}
+          </div>
+        </Block>
 
         <Block
           kicker="Profil d'audience"
@@ -220,6 +230,12 @@ export default function Partenariats() {
             </div>
           </div>
           <CopyEmail email={CONTACT_EMAIL} />
+          <p className="mt-3 text-sm text-subdued">
+            <Link href="/media-kit" className="font-bold underline underline-offset-2 hover:text-foreground">Media kit</Link> ·{" "}
+            <a href={MEDIA_KIT_URL} download className="font-bold underline underline-offset-2 hover:text-foreground">
+              PDF, 2 pages
+            </a>
+          </p>
         </Block>
       </main>
 

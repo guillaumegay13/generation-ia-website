@@ -26,6 +26,11 @@ Each episode is one file in `content/<slug>.md`. The homepage list and the artic
 - Every page sets `alternates: alternatesFor(path)` (canonical URL + RSS feed link). A page's `alternates` replaces the layout's, so always go through this helper.
 - JSON-LD: a `@graph` with `WebSite`, `Person` (host), `PodcastSeries` and `FAQPage` on the homepage; `PodcastEpisode` (+ `VideoObject` when there is a YouTube video) and `BreadcrumbList` on episode pages. Serialize with `jsonLd()`.
 
+## Partenariats and media kit
+
+- `/partenariats` and `/media-kit` read the same data: `lib/partners.ts` (formats, guests, audience profile) and `DOWNLOADS` in `lib/site.ts`. Prices are never shown: "tarifs sur demande".
+- `/media-kit` is a responsive page on screen and exactly 2 A4 pages in print. After changing it or its data, regenerate the PDF and commit it: `npm run build && npm start`, then `npm run mediakit` (writes `public/media-kit-generation-ia.pdf` with headless Chrome). Check it has 2 pages.
+
 ## Short links
 
 `/discord` redirects to the current Discord invite (see `redirects()` in `next.config.ts`). Discord invites expire: when the invite changes, update only that destination. Link to `https://generationia.xyz/discord` everywhere (site, YouTube, RSS), never to a raw invite.

@@ -73,3 +73,18 @@ body::after {
     animation: none;
   }
 }
+
+/* Print (media kit PDF): no site banner, no grain, keep dark backgrounds. */
+@media print {
+  [data-print-hide] {
+    display: none !important;
+  }
+  body::after {
+    display: none;
+  }
+  html,
+  body {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+}
