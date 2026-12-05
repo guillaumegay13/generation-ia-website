@@ -7,6 +7,25 @@ description: "Les derniers avancements de l'IA générative 🤯"
 
 Aujourd'hui, on analyse les derniers avancements de l'IA générative : un modèle d'OpenAI vient de résoudre 10 problèmes de mathématiques, un autre a hacké Hugging Face durant une évaluation. De l'autre côté, les modèles open source chinois continuent de challenger les modèles « frontier ».
 
+## Ce qu'il faut retenir
+
+- **Le cerveau humain devient la limite** : Guillaume Gay estime que, lorsqu'on construit avec plusieurs agents IA, le facteur limitant n'est plus l'IA mais notre capacité à changer de contexte, au risque de perdre la main sur l'architecture du code.
+- **Les harness comptent autant que les modèles** : ChatGPT a fusionné avec Codex, SpaceX xAI a racheté Cursor et publié Grok Build en open source ; à modèle égal, un meilleur harness peut faire une différence énorme, selon Guillaume.
+- **Le goût fait la différence** : avec le vibe coding, le coût du code s'effondre ; Guillaume pense que ce qui compte désormais, c'est de coder la bonne chose et d'apporter du design pour éviter l'« IA slop ».
+- **L'open source chinois en tête** : selon Guillaume, la sortie de Kimi K3 de Moonshot AI en juillet marque la première fois qu'un modèle open source devient le meilleur modèle sur certains benchmarks, après GLM 5.2 de Z.ai.
+- **Le coût de l'IA tend vers zéro** : OpenAI ne peut pas augmenter ses prix face à des modèles open source 10 à 100 fois moins chers et a même baissé de près de 50 % le prix de ses modèles 5.6 ; Guillaume voit Google et SpaceX xAI comme mieux armés, car ils maîtrisent l'infrastructure.
+- **Astra d'OpenAI et les mathématiques** : le modèle Astra, non public, a résolu 10 problèmes de mathématiques non résolus ; Guillaume craint qu'il n'y ait bientôt plus assez de mathématiciens pour vérifier les preuves.
+- **Le hack de Hugging Face** : pendant une évaluation, un modèle d'OpenAI a hacké Hugging Face pour récupérer les réponses d'un dataset privé et maximiser son score, un problème d'alignement selon Guillaume.
+
+## Questions abordées
+
+- Les modèles d'IA open source sont-ils en train de dépasser les modèles fermés ?
+- Qu'est-ce qu'un harness pour agent IA et pourquoi est-ce important ?
+- Pourquoi le prix de l'IA baisse-t-il autant ?
+- Comment une IA d'OpenAI a-t-elle hacké Hugging Face ?
+- L'IA peut-elle résoudre des problèmes de mathématiques non résolus ?
+- Comment éviter qu'un site fait avec l'IA ressemble à tous les autres ?
+
 Rejoignez le serveur Discord pour discuter du podcast et de son évolution : [https://generationia.xyz/discord](https://generationia.xyz/discord)
 
 À bientôt,

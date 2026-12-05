@@ -9,6 +9,24 @@ Dans cet épisode solo, je reviens sur la démission de Jensen Huang, fondateur 
 
 Je raconte comment Nvidia est passée des cartes graphiques pour le jeu vidéo au cœur de la révolution de l'IA : les GPU, l'écosystème CUDA, le rôle de TSMC et d'ASML, le carnet de commandes des grands labos et le rachat de Hugging Face. Puis on revient sur l'affaire révélée par le New York Times, la théorie d'une attaque coordonnée, et ce que ce départ change dans la bataille entre IA ouverte et IA fermée.
 
+## Ce qu'il faut retenir
+
+- **Des GPU du jeu vidéo à l'IA** : Nvidia, cofondée en 1993 par Jensen Huang, né à Taipei, concevait des GPU pour le jeu vidéo ; ces puces de calcul parallèle se sont révélées idéales pour entraîner les modèles d'IA, et Nvidia est devenue la première valorisation boursière mondiale, devant Apple.
+- **CUDA, l'avantage décisif** : l'écosystème logiciel CUDA, propriété de Nvidia, donne à l'entreprise une avance difficile à rattraper face à AMD ou Huawei.
+- **Une chaîne très concentrée** : Nvidia conçoit les puces, TSMC les fabrique à Taïwan et ASML, aux Pays-Bas, fournit les machines de lithographie indispensables.
+- **Un pouvoir sur la course à l'IA** : Anthropic, OpenAI, Amazon ou Google dépendent des livraisons de GPU Nvidia ; Mistral a entraîné Mistral Large 4 sur environ 4 800 GPU, contre jusqu'à 100 000 chez certains concurrents américains selon Guillaume Gay.
+- **L'affaire** : un article du New York Times du 29 octobre 2026 évoque une relation entre Jensen Huang et Alice Huang, soupçonnée d'espionnage pour la Chine ; il a reconnu une relation extraconjugale le 8 novembre puis démissionné le 11, et l'action Nvidia a perdu 4,3 % le 12 novembre.
+- **La théorie d'une attaque coordonnée** : le CEO de Replit a jugé le timing suspect, en pleine bataille entre IA ouverte et IA fermée et avant l'IPO d'Anthropic ; aucune preuve n'a été trouvée, et cette hypothèse reste spéculative.
+- **L'enjeu de l'open source** : Jensen Huang défendait les modèles ouverts, notamment avec l'annonce du rachat de Hugging Face ; Guillaume estime, comme Clem Delangue, que l'IA ne doit pas être concentrée dans quelques mains.
+
+## Questions abordées
+
+- Pourquoi Jensen Huang a-t-il démissionné de Nvidia ?
+- Pourquoi Nvidia est-elle si importante pour l'intelligence artificielle ?
+- Qu'est-ce que CUDA et pourquoi est-ce un avantage pour Nvidia ?
+- Quel est le rôle de TSMC et d'ASML dans la fabrication des puces d'IA ?
+- La chute de Jensen Huang est-elle une attaque contre l'IA open source ?
+
 Rejoins le Discord : [https://generationia.xyz/discord](https://generationia.xyz/discord)
 
 Me contacter : [https://guillaumegay.pro](https://guillaumegay.pro)

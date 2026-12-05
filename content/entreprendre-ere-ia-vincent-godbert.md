@@ -7,6 +7,25 @@ description: "Entreprendre à l'ère de l'IA - avec Vincent Godbert"
 
 Dans cet épisode, j'ai le plaisir de recevoir Vincent Godbert pour parler d'entrepreneuriat à l'ère de l'IA. Vincent dirige Elevation, un nouvel accélérateur de startups tech. Il nous partage sa vision de l'entrepreneuriat, la place de l'IA dans les nouvelles startups et comment l'utiliser comme levier opérationnel.
 
+## Ce qu'il faut retenir
+
+- **Elevation** : l'accélérateur dirigé par Vincent Godbert, installé au Triplex à Lille et lié au fonds 404 Ventures de Mathieu Tarnus (fondateur du groupe Positive), investit 100 000 euros à l'entrée et peut réinvestir 400 000 euros après six mois d'accompagnement.
+- **Ce qu'Elevation cherche** : des startups tech B2B avec une première traction, sans deep tech, avec une ambition internationale ; il n'y a pas de thèse « IA », car selon Vincent Godbert toutes les startups intègrent déjà l'IA.
+- **L'IA rend plus gourmand** : selon lui, le piège est de multiplier les projets et les fonctionnalités parce qu'on va plus vite, au lieu de se concentrer sur un vrai problème et sur le chiffre d'affaires.
+- **Verticaliser pour survivre** : les startups généralistes sont les premières remplacées quand OpenAI ou Anthropic sortent une fonction native ; Vincent Godbert conseille de cibler d'abord un métier précis et ses contraintes.
+- **Un rythme imposé** : chaque lundi, les startups d'Elevation fixent des objectifs pondérés (chiffre d'affaires, prospects, fonctionnalités) affichés sur un tableau de classement, avec un suivi de l'équipe dans la semaine.
+- **Le contexte rend l'IA performante** : Guillaume Gay et Vincent Godbert jugent que les agents sont bien meilleurs avec les bonnes données d'entreprise, mais que le « cerveau commun » (partage des conversations et des permissions) reste un problème non résolu, donc une opportunité de startup.
+- **Démarrer à côté de son job** : Vincent Godbert estime qu'avec l'IA on peut lancer de petits projets en parallèle d'un emploi, puis passer à plein temps quand une traction apparaît.
+
+## Questions abordées
+
+- Comment entreprendre à l'ère de l'IA ?
+- Une startup peut-elle survivre quand OpenAI sort une fonction concurrente ?
+- Pourquoi l'IA ne rend-elle pas tout le monde vingt fois plus productif ?
+- Qu'est-ce que l'accélérateur Elevation à Lille ?
+- Faut-il lancer sa startup à côté de son emploi ?
+- Quand faut-il pivoter ?
+
 Rejoins le Discord : [https://generationia.xyz/discord](https://generationia.xyz/discord)
 
 Pour suivre Vincent sur LinkedIn : [https://www.linkedin.com/in/vincentgodbert/](https://www.linkedin.com/in/vincentgodbert/)

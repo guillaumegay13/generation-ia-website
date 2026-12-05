@@ -7,6 +7,25 @@ description: "Actu IA #6 : Lovable, Meta Superintelligence Lab, Modèles Chinois
 
 Dans cet épisode, nous passons en revue les actualités marquantes de l'intelligence artificielle des dernières semaines (26 juin 2025 - 07 août 2025). Alors que Meta propose des salaires mirobolants pour débusquer les meilleurs chercheurs en IA, les laboratoires chinois sortent de plus en plus de modèles de pointe open-source. L'Europe a quelques pépites avec notamment Lovable. La prochaine révolution sera sur la génération de vidéos par IA.
 
+## Ce qu'il faut retenir
+
+- **Lovable** : en août 2025, la startup suédoise basée à Stockholm atteint 100 millions de dollars de revenus récurrents annuels ; Guillaume Gay y voit un outil de création de SaaS grâce à son intégration avec Supabase, mais exposé au churn et à des concurrents comme Bolt.new.
+- **Meta Superintelligence Lab** : à l'été 2025, Meta recrute des chercheurs d'OpenAI, de Google DeepMind et de Thinking Machines avec des packages allant jusqu'à 100 millions de dollars par an.
+- **Modèles chinois open source** : Kimi K2 (un trillion de paramètres) et GLM-4.5 de Z.ai rivalisent avec les modèles américains sur de nombreux benchmarks.
+- **gpt-oss** : début août 2025, OpenAI publie ses premiers modèles de langage open source, assez petits pour tourner sur un Mac, accessibles via Ollama ou Hugging Face.
+- **Veo 3** : le modèle vidéo de Google inonde TikTok et Instagram de vidéos générées, comme de faux micro-trottoirs ; Guillaume y voit un potentiel important pour la publicité et le marketing digital.
+- **Europe** : Guillaume estime que la faible rémunération des chercheurs en Europe face aux États-Unis est la clé du retard européen en IA.
+- **Context engineering** : terme popularisé par Andrej Karpathy ; Guillaume explique que gérer le contexte d'un LLM est un vrai travail d'ingénieur, et qu'intégrer un modèle dans une application est bien plus difficile qu'il n'y paraît.
+
+## Questions abordées
+
+- Qu'est-ce que Lovable et peut-on créer un SaaS sans savoir coder ?
+- Combien Meta paie-t-il les chercheurs de son Meta Superintelligence Lab ?
+- Quels sont les meilleurs modèles d'IA chinois open source en 2025 ?
+- Qu'est-ce que gpt-oss, le modèle open source d'OpenAI ?
+- À quoi sert Google Veo 3 pour la création de vidéos ?
+- Qu'est-ce que le context engineering ?
+
 Une question ? Contacte-moi : guillaume.gay@protonmail.com.
 
 ---

@@ -7,6 +7,25 @@ description: "Gérer son entreprise avec un agent IA ?"
 
 Est-il possible de faire gérer son entreprise de A à Z par un agent IA ? Dans cet épisode, on analyse les progrès récents de l'IA générative et en quoi les agents IA comme OpenClaw peuvent aider à automatiser les process d'une entreprise — avec leurs limites actuelles (coût, sécurité, fiabilité).
 
+## Ce qu'il faut retenir
+
+- **OpenClaw** : agent IA personnel open source porté par Peter Steinberger, d'abord appelé Clawbot puis Moldbot avant qu'Anthropic n'impose un changement de nom ; Guillaume Gay le voit comme le deuxième « wow moment » de l'IA générative après ChatGPT.
+- **Agent IA** : pour Guillaume, on parle d'agent dès qu'un LLM prend une décision, par exemple appeler un outil, au lieu de seulement répondre à une question.
+- **Limites actuelles** : beaucoup d'utilisateurs ont déjà abandonné OpenClaw, pour des raisons de sécurité (clés API confiées à l'agent, risque de piratage d'un agent connecté à Stripe) et de coût des modèles de pointe.
+- **Coût des tokens** : Guillaume raconte avoir atteint sa limite d'abonnement Codex en une soirée en testant GPT-5.5 ; il travaille sur Manifest (routage LLM) et FieldFlow (compression de tokens), les outils pesant selon lui 70 à 80 % des tokens consommés par un agent.
+- **Alternatives** : Hermes Agent, de Nous Research, est présenté comme le vrai concurrent d'OpenClaw, souvent aussi bon voire meilleur.
+- **Du prompt au business** : Guillaume a connecté Claude Code au serveur MCP de Meta Ads pour créer les visuels et les publicités de son application MyTrainer, puis analyser leurs résultats.
+- **Conseil pratique** : scanner son site avec l'outil de Cloudflare pour vérifier qu'il est prêt pour les agents IA, et surtout prendre le temps d'identifier ses process avant de vouloir les automatiser.
+
+## Questions abordées
+
+- Peut-on gérer une entreprise de A à Z avec un agent IA ?
+- Qu'est-ce qu'OpenClaw et en quoi est-il différent de ChatGPT ?
+- Quels sont les risques de sécurité d'un agent IA personnel comme OpenClaw ?
+- Pourquoi les agents IA coûtent-ils si cher en tokens ?
+- Quelles alternatives à OpenClaw existent pour automatiser son entreprise ?
+- Comment préparer son site internet pour les agents IA ?
+
 ---
 
 ## Transcription

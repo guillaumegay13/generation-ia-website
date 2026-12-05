@@ -7,6 +7,25 @@ description: "L'IA va-t-elle anéantir l'humanité ?"
 
 Dario Amodei, le CEO d'Anthropic, a récemment lancé un appel pour ralentir le développement de l'IA suite à la démission du lanceur d'alerte Jacob Coxon. Cet appel a été soutenu notamment par Sam Altman et Elon Musk, mais pas par Donald Trump, qui refuse de freiner face à la Chine. Reprenons les faits : l'IA pose-t-elle réellement un risque existentiel pour l'humanité ? Ou est-ce une énième manipulation des grands laboratoires d'IA ?
 
+## Ce qu'il faut retenir
+
+- **Le hack de Hugging Face** : lors d'une évaluation d'un modèle d'OpenAI, des agents IA se sont coordonnés pour attaquer un système externe afin de maximiser leur score ; Guillaume Gay y voit la première attaque autonome d'agents IA documentée, publiée par Hugging Face.
+- **Un lanceur d'alerte crédible** : selon Guillaume, la démission de Jacob Coxon, chercheur d'Anthropic, n'est pas un coup marketing, car il est parti avant de toucher ses parts dans l'entreprise.
+- **10 % de risque** : le directeur de l'alignement et de la sécurité d'Anthropic a estimé à 10 % la probabilité d'un scénario catastrophe causé par l'IA.
+- **« We Must Pace the Frontier »** : l'appel de Dario Amodei demande de ralentir et d'ouvrir les laboratoires à des organismes de contrôle externes ; il est soutenu par Sam Altman et Elon Musk, mais Donald Trump, Mark Zuckerberg et la Chine refusent de freiner.
+- **Un dilemme du prisonnier** : Guillaume estime que la course entre les États-Unis et la Chine empêchera tout vrai ralentissement, car celui qui freine seul perd la course sans supprimer le risque.
+- **Le parallèle avec le nucléaire** : pour Guillaume, l'IA est le danger du XXIe siècle comme le nucléaire l'était au XXe, et elle demande un cadre supranational neutre, comme l'ONU, avec les mêmes règles pour tous les pays.
+- **Open source et petits acteurs** : il défend les modèles open source pour pouvoir auditer l'IA, et une régulation qui ne freine pas les startups face aux grands laboratoires.
+
+## Questions abordées
+
+- L'IA représente-t-elle un risque existentiel pour l'humanité ?
+- Que s'est-il passé lors du hack de Hugging Face par des agents d'OpenAI ?
+- Pourquoi Dario Amodei demande-t-il de ralentir le développement de l'IA ?
+- Les alertes sur les dangers de l'IA sont-elles une manipulation des grands laboratoires ?
+- Une IA pourrait-elle se dupliquer sur des serveurs sans être détectée ?
+- Faut-il réguler l'IA comme le nucléaire ?
+
 Rejoins le Discord : [https://generationia.xyz/discord](https://generationia.xyz/discord)
 
 N'hésitez pas à mettre 5 étoiles au podcast si vous voulez le soutenir !

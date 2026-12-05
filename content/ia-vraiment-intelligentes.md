@@ -7,6 +7,25 @@ description: "Les intelligences artificielles sont-elles vraiment intelligentes 
 
 Dans cet épisode, on explore le mode de raisonnement des intelligences artificielles. Comment sont-elles conçues ? En quoi leur fonctionnement diffère-t-il de notre cerveau ? Et surtout : une IA pourrait-elle un jour devenir consciente ? Autant de questions passionnantes qu'on décortique ensemble dans cet épisode de *Génération IA*.
 
+## Ce qu'il faut retenir
+
+- **Se former à l'IA** : en mai 2025, plus de 250 dirigeants américains, dont ceux d'Airbnb, LinkedIn et Zoom, ont signé une lettre ouverte demandant que l'apprentissage de l'IA devienne obligatoire à l'école.
+- **Développeurs** : le youtubeur Benjamin Code, plus de 10 ans d'expérience, explique ne plus avoir écrit une ligne de code lui-même depuis trois mois ; Guillaume Gay rappelle qu'il faut maîtriser une tâche pour bien la déléguer à l'IA.
+- **Fonctionnement d'un LLM** : un réseau de neurones artificiels entraîné sur d'immenses volumes de texte prédit le mot suivant selon des probabilités, ce qui explique qu'une même question ne donne jamais exactement la même réponse.
+- **Chaîne de pensée** : des chercheurs ont constaté qu'en demandant à l'IA d'expliquer son raisonnement étape par étape, ses réponses devenaient plus justes, ce qui a mené aux modèles de raisonnement.
+- **Boîte noire** : Dario Amodei, CEO d'Anthropic, alerte sur le fait qu'on ne sait pas exactement pourquoi un modèle prend tel ou tel chemin, et plaide pour mieux le comprendre.
+- **Intelligence et conscience** : Ilya Sutskever, ex-chercheur en chef d'OpenAI et fondateur de Safe Superintelligence (SSI), estime que bien prédire le mot suivant est une forme d'intelligence et qu'une IA pourrait un jour être consciente ; Yann LeCun pense qu'il faudra d'autres architectures que les transformers.
+- **Conseil pratique** : Guillaume suggère d'appliquer la même méthode à soi-même en explicitant ses étapes de raisonnement avant de répondre.
+
+## Questions abordées
+
+- Les intelligences artificielles sont-elles vraiment intelligentes ?
+- Comment fonctionne le raisonnement d'une IA comme ChatGPT ?
+- Pourquoi ChatGPT ne donne-t-il jamais deux fois la même réponse ?
+- Qu'est-ce que la chaîne de pensée (chain of thought) en IA ?
+- Une IA peut-elle devenir consciente ?
+- Quelle différence entre le cerveau humain et un réseau de neurones artificiels ?
+
 Vidéo YouTube de Benjamin Code : [https://youtu.be/aKID17HgAmI?si=YVshZxEg_4cfWjYe](https://youtu.be/aKID17HgAmI?si=YVshZxEg_4cfWjYe)
 
 Une question ? Contacte moi : guillaume.gay@protonmail.com

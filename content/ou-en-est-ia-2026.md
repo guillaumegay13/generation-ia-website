@@ -9,6 +9,25 @@ Faisons le point sur l'IA générative en 2026 : où en sommes nous ? Êtes-vous
 
 J'essaye humblement de fournir quelques éléments de réponse dans ce podcast brut.
 
+## Ce qu'il faut retenir
+
+- **Pas de panique** : face à la vague de formations à Claude Code sur les réseaux sociaux, Guillaume Gay rappelle que la meilleure façon d'apprendre ces outils est de les utiliser et de leur demander comment s'en servir.
+- **2026, année des agents IA** : un agent est un modèle connecté à des outils et à des API qui prend des décisions, par exemple chercher sur internet ou consulter Booking.com ; plus le modèle est intelligent, meilleures sont ses décisions.
+- **Course entre laboratoires** : Guillaume décrit une crise interne chez OpenAI début 2026, qui se recentre après Sora et le navigateur ChatGPT Atlas, face à Anthropic qui gagne du terrain en entreprise ; les modèles open source chinois se rapprochent des meilleurs.
+- **OpenClaw** : agent IA personnel open source, installé sur son ordinateur ou un serveur et piloté via WhatsApp, Telegram ou Discord ; Guillaume pense qu'il deviendra la norme chez les particuliers, mais dit avoir dépensé 25 dollars de tokens en moins de 24 heures lors de son premier test.
+- **Manifest** : plugin OpenClaw de routage des modèles, sur lequel Guillaume travaille, pour réduire de 70 à 90 % les coûts d'IA.
+- **Productivité et dette technique** : il met en garde contre la culpabilité de ne pas produire et rappelle que chaque ligne de code générée ajoute de la complexité ; il insiste sur l'importance de comprendre l'architecture.
+- **Emploi** : en citant Dario Amodei et Philippe Aghion (destruction créatrice), Guillaume estime que beaucoup de métiers de bureau, notamment juniors, seront automatisés et que c'est le premier sujet politique du moment.
+
+## Questions abordées
+
+- Où en est l'intelligence artificielle en 2026 ?
+- Qu'est-ce qu'un agent IA et comment fonctionne-t-il ?
+- Qu'est-ce qu'OpenClaw et faut-il l'installer ?
+- Comment réduire le coût d'un agent IA comme OpenClaw ?
+- Claude Dispatch et le contrôle de l'ordinateur à distance sont-ils vraiment utiles ?
+- L'IA va-t-elle remplacer les emplois de bureau ?
+
 Téléchargez MyTrainer : [https://mytrainerapp.io/download](https://mytrainerapp.io/download)
 
 Plugin OpenClaw Manifest : [https://manifest.build](https://manifest.build)

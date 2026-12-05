@@ -9,6 +9,25 @@ Dans cet épisode solo, je fais le point sur une année où tout a basculé : le
 
 Je reviens sur les trois derniers épisodes avec Laurent Daudet, Vincent Godbert et Christophe Aulnette, sur l'emploi face à l'IA à l'approche de la présidentielle 2027 et sur la lettre du pape Léon XIV. Je partage aussi les outils que j'utilise vraiment au quotidien : pourquoi trier ses mails est un mauvais cas d'usage pour un agent personnel, ce qu'est le « harnais » autour d'un modèle, et pourquoi je travaille aujourd'hui avec Claude Code, Claude Opus 5.5 et Paradev.
 
+## Ce qu'il faut retenir
+
+- **L'année des agents** : selon Guillaume Gay, la promesse de fin 2025 s'est réalisée ; en 2026, les agents IA sont devenus fiables et surpassent les humains dans de nombreux domaines.
+- **Les mathématiques sont tombées** : reprenant une formule attribuée à Cédric Villani, Guillaume explique que les IA démontrent désormais de nouveaux théorèmes avec des preuves formalisées, ce qui en fait un outil de puissance pour les pays.
+- **L'emploi au cœur de 2027** : Microsoft a proposé un plan de départ de 60 000 salariés, mais tout n'est pas dû à l'IA ; Guillaume n'est pas pessimiste, car un humain doit rester responsable de ce qui est produit.
+- **Les mails, un mauvais cas d'usage** : pour lui, déléguer la lecture et l'écriture de ses mails à un agent personnel est une fausse bonne idée ; un agent personnel utile doit surtout être proactif sans devenir du spam.
+- **Le harnais compte autant que le modèle** : le harnais (outils, prompt, contexte, skills) pèse lourd dans les résultats, donc Guillaume privilégie les outils où modèle et harnais sont optimisés ensemble, comme Claude Code avec Claude Opus 5.5, qu'il juge le meilleur rapport qualité-prix.
+- **Paradev comme orchestrateur** : il utilise Paradev pour lancer Claude Code, Codex ou d'autres agents dans des sessions isolées, y compris sur un VPS pour des automatisations asynchrones.
+- **Mistral 4** : le modèle open source de Mistral, entraîné sur environ 4 000 GPU, arrive premier sur le benchmark Frontier Code de Cognition, qui vérifie que le code produit serait réellement fusionné, et serait aussi très bon en cybersécurité.
+
+## Questions abordées
+
+- 2026 est-elle l'année où les agents IA sont devenus autonomes ?
+- L'IA est-elle meilleure que les humains en mathématiques ?
+- L'IA va-t-elle détruire des emplois en France ?
+- Quels sont les vrais bons cas d'usage d'un agent IA personnel ?
+- Qu'est-ce que le harnais d'un modèle d'IA ?
+- Quels outils d'IA utiliser pour coder en 2026 ?
+
 Tous mes liens : [https://taap.it/guillaumegay](https://taap.it/guillaumegay)
 
 *Transcription brute générée automatiquement par Whisper — peut contenir des imprécisions.*

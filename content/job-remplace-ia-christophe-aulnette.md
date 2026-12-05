@@ -9,6 +9,25 @@ Dans cet épisode, j'ai le plaisir de recevoir Christophe Aulnette, ancien patro
 
 Christophe sort le 5 novembre son nouveau livre, « Ma carrière, mon affaire – Réussir sa vie pro à l'ère de l'IA ».
 
+## Ce qu'il faut retenir
+
+- **L'employabilité avant l'emploi** : selon Christophe Aulnette, la carrière linéaire est morte et le CDI n'est plus une sécurité ; ce qui compte, c'est la capacité à rebondir d'une trajectoire à l'autre, ce qu'il appelle la souveraineté professionnelle.
+- **Irremplaçable dedans, inemployable dehors** : il met en garde contre les compétences propres à une seule entreprise (process, acronymes), qui font perdre sa valeur sur le marché, ce qu'il appelle la « malédiction du couteau suisse ».
+- **Le problème des juniors** : les tâches répétitives qui servaient à former les débutants sont désormais confiées à des agents IA ; il plaide pour un sas d'apprentissage, par exemple l'alternance, et pour des écoles centrées sur un socle minimal, le découpage des problèmes complexes et les compétences humaines.
+- **Tout n'est pas la faute de l'IA** : la crise économique pèse aussi sur l'emploi, et automatiser 20 % du temps de cinq personnes ne permet pas de supprimer un poste ; en revanche, les freelances profitent pleinement de l'IA dès aujourd'hui.
+- **Le Shadow IA** : selon Christophe Aulnette, environ 70 % des salariés utilisent leur IA personnelle pour leur travail, souvent parce que l'outil fourni par l'entreprise est moins bon.
+- **Éviter la dépendance** : le document d'introduction en bourse d'Anthropic vise un marché de 28 000 milliards de dollars, soit la masse salariale mondiale des cols blancs ; il conseille aux entreprises de garder la réversibilité et de construire un savoir-faire indépendant du fournisseur de LLM.
+- **Le paradoxe de Jevons** : en 2016, Geoffrey Hinton conseillait d'arrêter de former des radiologues, et il n'y en a jamais eu autant ; pour Christophe Aulnette, l'IA peut créer des emplois si les entreprises en font un outil de croissance plutôt que de réduction des coûts.
+
+## Questions abordées
+
+- L'IA va-t-elle remplacer mon emploi ?
+- Le CDI protège-t-il encore face à l'IA ?
+- Comment les juniors peuvent-ils trouver un premier emploi à l'ère de l'IA ?
+- Qu'est-ce que le Shadow IA en entreprise ?
+- Faut-il éviter de dépendre d'un seul fournisseur d'IA comme Anthropic ?
+- Quelles compétences développer pour rester employable avec l'IA ?
+
 Pour précommander le livre : [FNAC](https://www.fnac.com/a23311465/Christophe-Aulnette-Ma-carriere-mon-affaire) · [Amazon](https://www.amazon.fr/dp/2489257013)
 
 Tous mes liens : [https://taap.it/guillaumegay](https://taap.it/guillaumegay)

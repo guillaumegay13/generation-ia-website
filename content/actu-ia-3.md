@@ -9,6 +9,24 @@ Dans cet épisode, nous passons en revue les actualités marquantes de l'intelli
 
 Un condensé rapide et accessible pour rester à jour sur l'évolution de l'IA générative.
 
+## Ce qu'il faut retenir
+
+- **IA et puces électroniques** : en réponse à Jean-Marc Jancovici, qui qualifie l'IA générative de gadget, Guillaume Gay cite une vidéo de Micode sur une puce conçue en 2024 par une IA à Princeton, plus efficace énergétiquement que les puces existantes.
+- **Claude 4** : en mai 2025, Anthropic sort Claude 4, dont Claude 4 Opus, immédiatement disponible dans Cursor ; Guillaume le juge meilleur pour coder que Claude 3.7.
+- **Vibe coding** : terme défini par Andrej Karpathy dans un tweet de février 2025 ; on décrit ce qu'on veut à l'IA, on accepte ses changements sans lire le code et on colle les messages d'erreur, ce qui reste selon Guillaume dangereux sans maîtrise.
+- **OpenAI et io** : en mai 2025, OpenAI s'associe à io, la société de Jony Ive, ancien designer d'Apple, pour créer un nouvel objet dont la nature reste inconnue.
+- **Échecs des gadgets IA** : le Rabbit R1 et l'AI Pin de Humane ont déçu, ce dernier étant qualifié par Marques Brownlee de pire produit qu'il ait testé ; Guillaume estime qu'un smartphone reste difficile à battre.
+- **ChatGPT Plus offert** : les Émirats arabes unis offrent ChatGPT Plus à leurs habitants ; Guillaume propose que la France offre Mistral à tous, comme Free le fait déjà pour ses abonnés.
+
+## Questions abordées
+
+- L'IA générative est-elle un gadget, comme le dit Jean-Marc Jancovici ?
+- Qu'apporte Claude 4 Opus pour coder ?
+- Qu'est-ce que le vibe coding ?
+- Quel objet OpenAI prépare-t-il avec Jony Ive ?
+- Pourquoi le Rabbit R1 et l'AI Pin de Humane ont-ils échoué ?
+- Pourquoi les Émirats arabes unis offrent-ils ChatGPT Plus à leurs habitants ?
+
 Une question ? Contacte-moi : guillaume.gay@protonmail.com.
 
 ---

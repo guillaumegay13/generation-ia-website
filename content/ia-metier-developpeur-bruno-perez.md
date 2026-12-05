@@ -9,6 +9,25 @@ L'IA va-t-elle tuer le métier de développeur ? Pas encore. Mais le métier tel
 
 On parle des software factories, des vibe coders, des compétences qui restent quand le code est « résolu », de la charge mentale de ceux qui orchestrent des agents, du paradoxe de Jevons, de la culture « AI-pilled » de la Silicon Valley, de la dépendance aux fournisseurs d'IA et des harness.
 
+## Ce qu'il faut retenir
+
+- **Pas encore, mais bientôt** : selon Bruno Pérez, l'IA n'a pas tué les développeurs aujourd'hui, mais le métier tel qu'on le connaît va disparaître, avec une demande en baisse, surtout pour les juniors.
+- **Les software factories** : de plus en plus d'entreprises automatisent la création et la vérification des pull requests jusqu'à la production ; pour Guillaume Gay, c'est adapté à certains cas, mais il faut toujours quelqu'un pour diriger l'usine et en porter la responsabilité.
+- **Ce qui reste humain** : pour Bruno Pérez, la compétence durable est de comprendre un besoin métier et de le traduire en solution technique ; le code est « résolu », l'architecture ne l'est pas encore, en novembre 2026.
+- **La charge mentale** : Guillaume explique qu'avec les agents, on devient beaucoup plus productif sans travailler moins, en jonglant entre des tâches en parallèle, et que le « flow » du codage manque.
+- **Le paradoxe de Jevons** : si tout le monde peut créer un logiciel, ceux qui gagnent de l'argent voudront recruter des développeurs expérimentés ; Bruno Pérez rappelle que 15 ans de digitalisation n'ont pas créé de chômage et que la demande en tokens explose.
+- **La culture « AI-pilled »** : à San Francisco, selon Bruno Pérez, on finance une vision plutôt qu'un business plan, et l'adoption de l'IA n'est même pas une question, contrairement à la France.
+- **Ne pas dépendre d'un fournisseur** : Manifest est une passerelle LLM open source, hébergeable chez soi, qui permet de plafonner les budgets et de changer de fournisseur ; selon Bruno Pérez, chaque entreprise doit posséder sa propre intelligence, ses outils et ses skills.
+
+## Questions abordées
+
+- L'IA va-t-elle remplacer les développeurs ?
+- Qu'est-ce qu'une software factory ?
+- Faut-il savoir coder pour créer un logiciel avec l'IA ?
+- Quelles compétences développer pour rester employable comme développeur ?
+- Comment éviter de dépendre d'un seul fournisseur d'IA comme Anthropic ou OpenAI ?
+- Qu'est-ce qu'un harness en IA ?
+
 *Transcription brute générée automatiquement par Whisper — peut contenir des imprécisions.*
 
 ---

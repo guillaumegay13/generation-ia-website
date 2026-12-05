@@ -9,6 +9,25 @@ Dans cet épisode solo, je reviens sur l'entrée en bourse d'Anthropic, valoris�
 
 Je parle du cerveau comme d'un muscle à entretenir, de la sécurité des modèles, du paradoxe de Jevons, de l'hypothèse de Riemann résolue avec Claude, de mon pari sur Alzheimer pour 2027, de la « mafia OpenAI », de la bulle de l'IA et de Claude Code.
 
+## Ce qu'il faut retenir
+
+- **Une IPO record** : Anthropic, créée il y a environ cinq ans par d'anciens chercheurs d'OpenAI, est entrée en bourse avec une valorisation de 1 500 milliards de dollars et a levé plus de 80 milliards de dollars à cette occasion.
+- **Le cerveau comme un muscle** : Guillaume Gay estime que déléguer sa réflexion à l'IA est l'un de ses principaux risques, mais qu'on peut le maîtriser, comme on limite son temps d'écran.
+- **Le paradoxe de Jevons** : selon lui, l'IA ne fait pas disparaître les développeurs ; tout le monde devient développeur, et les très bons profils seront encore plus recherchés pour passer les prototypes à l'échelle.
+- **L'hypothèse de Riemann** : un mathématicien d'Anthropic, Levent Alpöge, a annoncé l'avoir résolue avec Claude, dans une démonstration de 250 000 pages validée formellement par le logiciel Lean.
+- **Un pari pour 2027** : Guillaume parie qu'Anthropic, qui investit dans des laboratoires de biologie, trouvera en 2027 un traitement ou une avancée majeure contre la maladie d'Alzheimer.
+- **Une bulle financière, pas d'usage** : pour lui, il y a sans doute des survalorisations, mais la demande en tokens est quasi illimitée ; Anthropic serait presque rentable sur l'inférence, et s'est engagé à investir 900 milliards de dollars dans le calcul.
+- **Claude Code demande un apprentissage** : Guillaume recommande Claude Code, avec les skills et les MCP, mais rappelle qu'il y a une courbe d'apprentissage et que l'outil ne remplace pas la compétence.
+
+## Questions abordées
+
+- Combien vaut Anthropic après son entrée en bourse ?
+- L'IA rend-elle moins intelligent si on lui délègue sa réflexion ?
+- L'IA va-t-elle remplacer les développeurs ou en créer davantage ?
+- L'hypothèse de Riemann a-t-elle été résolue grâce à l'IA ?
+- L'IA est-elle une bulle ?
+- Qu'est-ce que la « mafia OpenAI » ?
+
 Rejoins le Discord : [https://generationia.xyz/discord](https://generationia.xyz/discord)
 
 Me contacter : [https://guillaumegay.pro](https://guillaumegay.pro)

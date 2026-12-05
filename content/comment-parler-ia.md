@@ -9,6 +9,24 @@ Dans cet épisode, nous allons voir comment parler concrètement avec une IA tel
 
 Nous allons explorer des cas concrets de prompts et comment les améliorer pour obtenir la bonne réponse du premier coup.
 
+## Ce qu'il faut retenir
+
+- **Bien parler à l'IA** : il ne s'agit pas d'être poli mais de bien formuler ce qu'on attend ; l'IA n'est pas dans votre tête, il faut lui donner assez de contexte, comme à un inconnu.
+- **Préciser le format** : Guillaume Gay conseille d'indiquer la longueur, le ton, un rôle (« comme si tu étais un expert en marketing ») et la forme de la réponse (liste, nombre de points, dissertation).
+- **Faire écrire le prompt par ChatGPT** : demander à ChatGPT de reformuler sa question en prompt détaillé donne, dans son test, une réponse bien mieux structurée.
+- **Brainstormer avant une image** : pour une publicité d'un sac Hermès sur la tour Eiffel, demander d'abord à ChatGPT de poser ses questions (ambiance, mise en scène, cadrage, moment de la journée, style, texte) évite de gaspiller le quota d'images.
+- **Chat et API** : dans le chat, un prompt compliqué est inutile dans 90 % des cas selon Guillaume ; avec l'API, le prompt engineering et les sorties structurées sont essentiels, notamment pour créer des agents IA.
+- **Prompts à tester** : parler comme Jésus-Christ ou un philosophe, demander une qualité et un défaut qu'on ignore sur soi, optimiser son emploi du temps, imaginer un métier du futur ou écrire un scénario à partir d'une image.
+- **Le pouvoir au peuple** : Guillaume cite Andrej Karpathy, pour qui les LLM ont été diffusés directement au grand public et profitent surtout aux particuliers qui n'ont ni juriste ni département juridique.
+
+## Questions abordées
+
+- Comment bien écrire un prompt pour ChatGPT ?
+- Comment obtenir la bonne image avec ChatGPT sans épuiser son quota ?
+- Peut-on demander à ChatGPT d'écrire son propre prompt ?
+- Quels prompts originaux tester sur ChatGPT ?
+- Pourquoi l'IA générative profite-t-elle surtout aux particuliers selon Andrej Karpathy ?
+
 Pour obtenir le transcript et les chapitres d'un fichier audio mp3 (comme un podcast), clique [ici](https://guillaumegay13-transcript-and-chapters-app-vqedx7.streamlit.app).
 
 Pour lire l'article de A. Karpathy, clique [ici](https://x.com/karpathy/status/1909308143156240538).

@@ -7,6 +7,25 @@ description: "Les concurrents de ChatGPT"
 
 La course à la meilleure intelligence artificielle est lancée à toute vitesse... Après avoir analysé ChatGPT, nous allons découvrir ensemble ses concurrents. Claude, Grok, Mistral, etc, ces noms vous parlent peut-être ? Dans quelle mesure sont-ils meilleurs que ChatGPT ? Comment les utiliser ? Découvrez les enjeux derrière cette course folle et apprenez à vous servir de ces différents outils.
 
+## Ce qu'il faut retenir
+
+- **Projets, tâches et Sora dans ChatGPT** : les projets combinent instructions et fichiers (une forme de RAG), les tâches planifient des requêtes récurrentes comme une revue d'actualité quotidienne, et Sora génère des vidéos.
+- **Claude d'Anthropic** : pour Guillaume Gay, le meilleur choix en mai 2025 pour écrire (styles d'écriture personnalisables) et coder ; Claude 3.5 Sonnet a marqué un tournant pour le code assisté par IA.
+- **Gemini de Google** : Google a inventé les Transformers mais s'est fait doubler par OpenAI ; Gemini rattrape son retard sur les benchmarks et offre une fenêtre de contexte de plus d'un million de tokens, mais Guillaume juge son interface de chat moins bonne que ChatGPT.
+- **Mistral AI** : la start-up française fondée par trois polytechniciens, dirigée par Arthur Mensch, mise sur l'open source et une réponse très rapide ; Guillaume estime qu'elle n'avait pas sorti de modèle de pointe depuis plusieurs mois.
+- **DeepSeek** : le modèle open source chinois a impressionné par ses performances, mais filtre les sujets politiques sensibles ; selon Guillaume, il a poussé OpenAI à baisser ses prix.
+- **Grok de xAI** : Grok 3 et son mode Deep Research sont utiles pour les problèmes complexes ; selon Jensen Huang, CEO de Nvidia, xAI a monté son data center en 19 jours.
+- **Llama, Meta AI et Lucie** : Meta publie ses modèles Llama en open source et lance l'application Meta AI, tandis que Lucie, l'IA publique française d'OpenLLM France, a fait un flop à sa sortie.
+
+## Questions abordées
+
+- Quels sont les principaux concurrents de ChatGPT ?
+- Quelle IA choisir pour écrire ou pour coder ?
+- Quelle est la différence entre Claude, Gemini, Mistral, Grok et DeepSeek ?
+- Qu'est-ce qu'un RAG et à quoi servent les projets dans ChatGPT ?
+- Comment programmer une tâche récurrente dans ChatGPT ?
+- Pourquoi Google s'est-il fait dépasser par OpenAI sur l'IA générative ?
+
 Une question ? Contacte moi : guillaume.gay@protonmail.com
 
 ---

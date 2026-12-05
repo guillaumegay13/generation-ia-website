@@ -7,6 +7,24 @@ description: "On fait le point sur l'IA et le podcast ! Claude Fable 5, Généra
 
 Dans ce nouvel épisode, on fait le point sur l'évolution de l'IA générative avec la sortie du nouveau modèle d'Anthropic Claude Fable 5, et sur la suite du podcast Génération IA.
 
+## Ce qu'il faut retenir
+
+- **Claude Fable 5, un modèle bridé** : selon Guillaume Gay, Anthropic a sorti Claude Fable 5 avec des restrictions sur l'entraînement d'autres modèles d'IA, la cybersécurité poussée et la biologie, notamment pour éviter la distillation par des concurrents chinois ; le modèle est très puissant pour coder mais très cher.
+- **Une économie d'allocation d'intelligence** : Guillaume estime qu'on va utiliser des modèles plus ou moins intelligents selon la tâche, le budget et la valeur créée, plutôt que de commenter chaque nouveau modèle.
+- **Le model routing** : Factory AI, indépendante des fournisseurs de modèles, oriente chaque requête vers un modèle suffisamment intelligent mais pas trop ; Guillaume souligne la difficulté d'estimer la complexité d'une tâche et le coût de l'invalidation du cache quand on change de modèle.
+- **Les benchmarks de code trompeurs** : Claude Fable 5 atteint environ 80 % sur un benchmark de code classique fondé sur des tests unitaires, mais moins de 50 % sur le nouveau benchmark de Cognition, qui mesure si les pull requests sont acceptées par les mainteneurs de 40 gros projets open source.
+- **Ne pas tout déléguer à l'IA** : Guillaume raconte qu'écrire lui-même un mail ou un post LinkedIn lui a pris dix fois moins de temps qu'itérer cinq fois avec ChatGPT, pour une qualité équivalente.
+- **L'IA va-t-elle détruire des emplois ?** : Guillaume défend un scénario optimiste de destruction créatrice, en citant Jeff Bezos, qui évoque une possible pénurie de main-d'œuvre, et le prix Nobel Philippe Aghion ; il alerte toutefois sur la concentration des richesses vers quelques entreprises.
+- **Le nom du podcast** : une newsletter nommée Génération IA, sans lien avec le podcast, a déposé le nom à l'INPI ; Guillaume réfléchit à renommer le podcast.
+
+## Questions abordées
+
+- Que peut-on faire et ne pas faire avec Claude Fable 5 ?
+- Qu'est-ce que le model routing en IA ?
+- Les benchmarks de code reflètent-ils vraiment le niveau des IA ?
+- Faut-il utiliser ChatGPT pour écrire tous ses mails et posts LinkedIn ?
+- L'IA va-t-elle remplacer les développeurs et détruire des emplois ?
+
 Mon LinkedIn : [https://www.linkedin.com/in/guillaume-gay-aa0ba6133/](https://www.linkedin.com/in/guillaume-gay-aa0ba6133/)
 
 Mon mail : guillaume.gay@protonmail.com

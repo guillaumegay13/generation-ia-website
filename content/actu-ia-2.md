@@ -9,6 +9,25 @@ Dans cet épisode, nous passons en revue les actualités marquantes de l'intelli
 
 Un condensé rapide et accessible pour rester à jour sur l'évolution de l'IA générative.
 
+## Ce qu'il faut retenir
+
+- **Google I/O 2025** : en mai 2025, Google a présenté Gemini 2.5 Pro et Flash avec un mode de raisonnement Deep Think, le projet Astra (assistant multimodal en temps réel), un mode IA dans la recherche Google et le modèle vidéo Veo 3.
+- **Mode IA de Google Search** : Guillaume Gay estime que ces réponses synthétisées vont réduire les clics vers les sites web, et donc le trafic et potentiellement les revenus publicitaires de Google.
+- **OpenAI Codex** : un agent qui code en tâche de fond à partir d'un dépôt GitHub, crée une branche avec la nouvelle fonctionnalité et peut être piloté depuis un smartphone, réservé en mai 2025 à l'abonnement à 200 euros par mois.
+- **GPT-4.1 dans ChatGPT** : le modèle, jusque-là disponible seulement via l'API, arrive dans ChatGPT ; Guillaume l'a jugé le meilleur pour son application après avoir comparé plusieurs modèles avec son propre outil d'évaluation.
+- **Devstral de Mistral** : un modèle open source pensé pour les agents de code, qui dépasserait GPT-4.1 mini d'environ 20 % ; Guillaume salue la capacité de Mistral à faire des modèles petits, frugaux et performants.
+- **Réponse à Jean-Marc Jancovici** : face à ses critiques sur France Inter (109 milliards pour l'IA contre 1 milliard par an pour l'Office national des forêts, l'IA « gadget »), Guillaume répond que les deux budgets ne s'opposent pas et que l'IA aide surtout ceux qui n'ont pas accès à un avocat ou un comptable.
+- **IA et environnement** : Guillaume reconnaît que l'IA consomme beaucoup d'énergie, cite une IA de Google qui prédit les feux de forêt, et conseille de bien rédiger ses prompts pour limiter le nombre de requêtes.
+
+## Questions abordées
+
+- Qu'est-ce que Google a annoncé à la Google I/O de mai 2025 ?
+- Comment fonctionne l'agent OpenAI Codex pour coder ?
+- Qu'est-ce que Devstral, le modèle open source de Mistral ?
+- Que reproche Jean-Marc Jancovici à l'IA générative ?
+- L'IA générative peut-elle être utile pour l'environnement ?
+- Le mode IA de Google va-t-il réduire le trafic des sites web ?
+
 Une question ? Contacte-moi : guillaume.gay@protonmail.com.
 
 ---

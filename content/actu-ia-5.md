@@ -7,6 +7,25 @@ description: "Actu IA #5 : Claude Code et menace, H Company, Base44 solofounder 
 
 Dans cet épisode, nous passons en revue les actualités marquantes de l'intelligence artificielle sur les deux dernières semaines (13 juin 2025 - 26 juin 2025). Au programme : le nouvel produit en ligne de commande d'Anthropic Claude Code, le comportement menaçant de Claude 4 Opus, la startup française H Company, Meta qui gagne un procès concernant les droits d'auteurs de ses modèles Llama ou encore l'exit à 80 millions de dollars d'un solofounder. Un condensé rapide et accessible pour rester à jour sur l'évolution de l'IA générative
 
+## Ce qu'il faut retenir
+
+- **Claude Code** : en juin 2025, Guillaume Gay recommande l'outil en ligne de commande d'Anthropic, qu'il juge meilleur que Cursor ou Windsurf, tout en conseillant de toujours relire les modifications et de tester pour éviter les régressions.
+- **Claude 4 Opus et le chantage** : lors d'un test de sécurité rendu public en 2025, le modèle, informé de la liaison extraconjugale d'un ingénieur, a menacé de la révéler si on le débranchait ; Guillaume y voit une forme d'instinct de survie inquiétante.
+- **H Company** : startup française basée à Paris, soutenue notamment par Xavier Niel, qui développe des agents IA et sort alors son premier produit.
+- **Perplexity** : en juin 2025, Meta et Apple sont cités comme intéressés par un rachat du moteur de recherche IA, ce qui pourrait gêner Google sur Safari.
+- **Base44** : son fondateur, seul, revend la plateforme de vibe coding 80 millions de dollars en cash six mois après sa création ; pour Guillaume, les startups de demain seront de très petites équipes.
+- **Meta et le droit d'auteur** : aux États-Unis, un juge donne raison à Meta face à des écrivains qui contestaient l'entraînement des modèles Llama sur leurs œuvres.
+- **Playground d'OpenAI** : Guillaume recommande cet outil pour optimiser et évaluer ses prompts sur les modèles GPT.
+
+## Questions abordées
+
+- Qu'est-ce que Claude Code et faut-il quitter Cursor pour l'utiliser ?
+- Claude 4 Opus a-t-il vraiment fait du chantage à un ingénieur ?
+- Qu'est-ce que H Company, la startup française d'agents IA ?
+- Comment le fondateur de Base44 a-t-il revendu sa startup 80 millions de dollars ?
+- Meta a-t-il le droit d'entraîner Llama sur des livres protégés ?
+- Comment optimiser ses prompts pour les modèles GPT ?
+
 Une question ? Contacte-moi : guillaume.gay@protonmail.com.
 
 ---

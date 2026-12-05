@@ -11,6 +11,25 @@ Avec Benjamin Drighès, CTO IA et associé chez Galadrim, nous allons voir comme
 
 Un épisode pour comprendre pourquoi le coût de l'IA n'est pas seulement une question de prix, mais surtout une question d'ingénierie.
 
+## Ce qu'il faut retenir
+
+- **Input et output n'ont pas le même prix** : selon Benjamin Drighès, CTO IA de Galadrim, le token de sortie coûte généralement 5 à 10 fois plus cher que le token d'entrée ; classifier un mail coûte donc peu, générer un article coûte plus.
+- **Le prix du token n'a pas explosé** : Benjamin estime que, rapporté à l'intelligence, le prix du token a plutôt baissé ; ce sont les workflows agentiques, avec leurs nombreux allers-retours et appels d'outils, qui font grimper la facture, et la fin des abonnements subventionnés pour les gros clients comme Uber.
+- **Contrôler le harness plutôt que le prompt** : pour borner les coûts, Galadrim limite par exemple le nombre de tours ou d'outils directement dans le code du harness, car un prompt reste interprété de manière non déterministe.
+- **Choisir le bon modèle** : Galadrim commence par un modèle frontière pour prouver la faisabilité, puis descend d'un cran (de type Opus, Sonnet, Haiku) tant que les performances ne se dégradent pas, en s'appuyant sur des jeux d'évaluation.
+- **La mémoire des IA est limitée par le matériel** : Benjamin explique que la taille du contexte, autour d'un million de tokens, est limitée par la bande passante mémoire des GPU et le KV cache ; on mime donc une mémoire en allant chercher les informations utiles (RAG).
+- **Le routing de modèles divise** : Benjamin préfère contrôler le modèle utilisé, car un routeur peut sous-estimer la complexité d'une tâche ; changer de modèle invalide aussi le cache.
+- **Le métier de développeur change** : depuis l'arrivée d'Opus en novembre, les ingénieurs passent davantage de temps à relire et à orchestrer les agents ; pour Benjamin, le métier devient plus exigeant mais la progression peut être plus rapide si l'on reste en contrôle.
+
+## Questions abordées
+
+- Pourquoi le coût de l'IA explose-t-il pour certaines entreprises ?
+- Comment réduire la facture d'IA d'une entreprise sans perdre en performance ?
+- Faut-il toujours utiliser les modèles d'IA les plus puissants ?
+- Qu'est-ce qu'un harness en IA ?
+- Pourquoi les IA n'ont-elles pas de mémoire à long terme ?
+- Comment l'IA transforme-t-elle le métier de développeur ?
+
 *Transcription brute générée automatiquement par Whisper — peut contenir des imprécisions.*
 
 ---

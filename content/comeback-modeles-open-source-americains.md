@@ -7,6 +7,25 @@ description: "Le comeback des modèles open source américains ? (Meta, Thinking
 
 Face à la pression des modèles open source chinois qui grappillent des parts de marché, les entreprises américaines se recentrent sur l'open source afin de les concurrencer. Meta, Thinking Machines, Grok : on fait le point sur ce comeback.
 
+## Ce qu'il faut retenir
+
+- **Meta revient avec l'open source** : le Meta Superintelligence Lab, dirigé par Alexandr Wang, a sorti Muse Spark et Muse Glimmer, ce dernier adapté aux tâches agentiques ; Guillaume Gay rappelle que l'open source est souvent une stratégie d'outsider.
+- **Thinking Machines et SSI** : Thinking Machines, fondée par Mira Murati, ancienne CTO d'OpenAI, a commencé par une API de fine-tuning pour chercheurs puis a sorti un modèle open source multimodal, Inkling ; Safe Superintelligence, la société d'Ilya Sutskever, n'a pas encore sorti de modèle.
+- **xAI et Grok** : Grok 4.6 est quasiment un modèle frontière mais pas open source ; SpaceX xAI a en revanche publié en open source GrokBuild, un équivalent de Claude Code écrit en Rust.
+- **Encourager l'IA fonctionne** : dans le papier d'Anthropic sur l'hypothèse de Riemann, un chercheur a simplement encouragé le modèle (« tu peux le faire, continue ») ; Guillaume a reproduit l'idée pendant une semaine avec Codex et obtenu des résultats mathématiques vérifiés avec Lean.
+- **Pas de fidélité au modèle** : selon Guillaume, les utilisateurs changent de modèle dès qu'un concurrent plus puissant sort ; il conseille des outils agnostiques au modèle comme OpenCode.
+- **La vraie bulle** : Guillaume estime qu'il n'y a pas de bulle de l'IA au sens de l'adoption, qui est réelle, mais une bulle autour d'OpenAI et d'Anthropic, qui n'ont pas de business model solide et sont exposés à la distillation.
+- **Mistral se recentre** : Mistral ne poursuit plus la course aux LLM frontières, sort des modèles spécialisés (modération, OCR) et va proposer le modèle chinois GLM 5.2 sur ses serveurs, ce que Guillaume voit comme un petit aveu d'échec mais un choix compréhensible.
+
+## Questions abordées
+
+- Pourquoi les entreprises américaines reviennent-elles aux modèles d'IA open source ?
+- Quels modèles Meta a-t-il sortis avec son laboratoire de superintelligence ?
+- Faut-il encourager une IA pour obtenir de meilleurs résultats ?
+- Y a-t-il une bulle de l'IA ?
+- Pourquoi Mistral abandonne-t-il la course aux modèles frontières ?
+- Pourquoi utiliser des outils d'IA compatibles avec tous les modèles ?
+
 Rejoins le Discord : [https://generationia.xyz/discord](https://generationia.xyz/discord)
 
 N'hésitez pas à mettre 5 étoiles au podcast si vous voulez le soutenir !

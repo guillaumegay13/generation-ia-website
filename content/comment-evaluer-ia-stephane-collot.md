@@ -7,6 +7,25 @@ description: "Comment évaluer une IA ? Avec Stéphane Collot (ex-Meta)"
 
 Dans ce nouvel épisode de Génération IA, nous avons la chance de recevoir Stéphane Collot. Stéphane est un expert du machine learning et a commencé sa carrière dans le secteur bancaire avant d'aller chez Meta où il contribue activement au développement des modèles d'IA génératives Llama. Il nous partage son expérience et explique comment évaluer efficacement une intelligence artificielle.
 
+## Ce qu'il faut retenir
+
+- **Un parcours entre finance et IA** : Stéphane Collot a travaillé 7 ans chez ING, puis trois ans et demi chez Meta à Londres, dont deux ans et demi sur l'IA générative, où il a contribué à Llama 3 et 4, avant de lancer sa start-up d'IA appliquée aux marchés financiers.
+- **Pourquoi Llama était open source** : selon Stéphane, Mark Zuckerberg estimait que l'avantage de Meta était ses 3 milliards d'utilisateurs, pas le modèle ; la licence de Llama interdisait son usage aux entreprises de plus de 700 millions d'utilisateurs.
+- **Le tournant après Llama 4** : Stéphane raconte que Llama 4, jugé décevant, a conduit Meta à racheter la moitié de Scale AI pour environ 13 milliards, à placer Alexandr Wang à la tête de l'IA et à publier beaucoup moins de recherche.
+- **Évaluer une IA** : on crée des benchmarks (un prompt et la réponse attendue) ; quand la réponse n'est pas vérifiable automatiquement, l'industrie utilise un « LLM as a judge », souvent plus intelligent et moins cher que des annotateurs humains.
+- **Contamination et benchmarks privés** : un benchmark présent dans les données d'entraînement ne mesure que la mémorisation ; Stéphane recommande des benchmarks privés comme SimpleBench, créé par le youtubeur AI Explained.
+- **Faire réécrire ses prompts par l'IA** : selon Stéphane, reformuler un prompt écrit par un humain avec l'IA améliore souvent la performance, par exemple la précision d'un LLM juge.
+- **L'IA et la bourse** : Stéphane ne croit pas que les LLM soient bons pour prendre des décisions d'investissement (en mai 2026) ; sa start-up utilise un modèle de deep learning sur des séries temporelles pour détecter des anomalies sur le marché obligataire, et est enregistrée auprès de la FCA britannique.
+
+## Questions abordées
+
+- Comment évalue-t-on un modèle d'intelligence artificielle ?
+- Qu'est-ce que le « LLM as a judge » ?
+- Pourquoi Meta a-t-il publié Llama en open source ?
+- Que s'est-il passé chez Meta après l'échec de Llama 4 ?
+- Peut-on faire confiance aux benchmarks des modèles d'IA ?
+- Une IA peut-elle faire gagner de l'argent en bourse ?
+
 Suivez Stéphane sur LinkedIn : [https://www.linkedin.com/in/stephanecollot](https://www.linkedin.com/in/stephanecollot)
 
 Le projet VibeBob open source : [https://github.com/stephanecollot/VibeBob](https://github.com/stephanecollot/VibeBob)

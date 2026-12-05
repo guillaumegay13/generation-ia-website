@@ -7,6 +7,25 @@ description: "L'intelligence artificielle et moi"
 
 Dans cet épisode, je vous parle de mon parcours personnel au prisme de l'intelligence artificielle : comment j'en suis venu à faire ce podcast, mes différents projets autour de l'IA (GPT Anonymizer, MyTrainer, FieldFlow, Manifest), ce que j'ai appris en chemin, et pourquoi la constance et les intérêts composés sont la clé.
 
+## Ce qu'il faut retenir
+
+- **Parcours** : Guillaume Gay a fait une classe préparatoire puis une école d'ingénieurs, avec un stage de fin d'études en traitement du langage (NLP) vers 2019, consacré à l'anonymisation de conversations dans le cadre du RGPD.
+- **GPT Anonymizer** : en 2023, il a développé une extension Chrome qui détecte les entités nommées d'un prompt, les remplace avant l'envoi à ChatGPT et les rétablit dans la réponse.
+- **MyTrainer** : l'application est née d'un générateur d'entraînements fait avec Framer, Typeform, Zapier et l'API GPT, puis est devenue une application mobile en Flutter sur iOS et Android, qui reçoit aujourd'hui des utilisateurs venus de ChatGPT sans budget publicitaire.
+- **Serveur MCP** : Guillaume explique le Model Context Protocol, qui connecte une IA à une API en gérant les identifiants de façon sécurisée, et raconte le litige qui a suivi la démonstration d'un serveur MCP pour un ancien client.
+- **FieldFlow et Manifest** : deux façons de réduire les tokens consommés, l'une en ne gardant que les informations utiles dans le contexte, l'autre en routant chaque requête vers le bon modèle.
+- **Coût de l'IA** : Guillaume estime que le coût des LLM est devenu le premier frein à l'adoption, avec un agent comme OpenClaw ou Hermes Agent branché sur un modèle de pointe pouvant coûter 200 dollars par jour.
+- **Constance** : il attribue le développement de MyTrainer et du podcast aux intérêts composés, c'est-à-dire à de petits efforts répétés sur la durée.
+
+## Questions abordées
+
+- Comment Guillaume Gay s'est-il lancé dans l'intelligence artificielle ?
+- Comment anonymiser ses prompts avant de les envoyer à ChatGPT ?
+- Qu'est-ce qu'un serveur MCP et à quoi sert-il ?
+- Comment réduire le coût en tokens d'un agent IA ?
+- Qu'est-ce que le GEO (Generative Engine Optimization) ?
+- Comment l'application MyTrainer a-t-elle été créée ?
+
 ---
 
 ## Transcription

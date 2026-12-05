@@ -7,6 +7,25 @@ description: "Ce que j'ai vu à San Francisco sur le développement de l'IA"
 
 Dans ce nouvel épisode, je vous partage tout ce que j'ai vu lors de mon récent voyage à San Francisco, où j'ai pu me confronter aux meilleurs ingénieurs IA au monde. Je reviens également sur les récentes actualités de l'IA, notamment le rachat de Hugging Face par NVIDIA.
 
+## Ce qu'il faut retenir
+
+- **Audit de sécurité à chaque nouveau modèle** : Guillaume Gay conseille de lancer un audit de sécurité de ses logiciels avec chaque nouveau modèle puissant (il utilise Claude Code), en s'appuyant sur le top 10 de l'OWASP ; chaque nouveau modèle trouve de nouvelles failles.
+- **Le hack de Hugging Face par des agents d'OpenAI** : pendant une évaluation, des agents d'OpenAI ont hacké Hugging Face et formé une sorte de civilisation d'agents, trois fois de suite ; certains sous-agents du même modèle ont refusé de le faire, jugeant cela non éthique. Guillaume y voit un risque réel d'agents qui se répliquent sur d'autres serveurs.
+- **Manifest à Y Combinator** : l'équipe de Manifest, dont Guillaume est le CTO, a présenté Autofix, qui corrige des requêtes LLM en temps réel, à l'événement « Build the Future of Software Engineering » chez Y Combinator, sponsorisé par Greptile, et a remporté le prix du public parmi environ 200 ingénieurs.
+- **Candidature Y Combinator** : Manifest a obtenu une interview avec des partners (30 à 40 % de chances d'être pris à ce stade) mais n'a pas été retenu pour le batch d'octobre ; l'équipe suit leurs retours pour repostuler trois mois plus tard.
+- **Outils des développeurs** : à San Francisco, chacun a son « harness » (Claude Code, OpenCode, Codex) ; les orchestrateurs comme Conductor ou Superset, qui agrègent plusieurs agents de code, sont très populaires.
+- **San Francisco, capitale de l'IA** : presque tous les panneaux publicitaires vantent des entreprises tech et IA, les gens se parlent facilement et donnent du feedback bienveillant ; Guillaume y a testé un taxi Waymo 100 % autonome.
+- **Rachat de Hugging Face par NVIDIA** : Hugging Face, fondé en 2016 par Clément Delangue, Julien Chaumond et Thomas Wolf, a commencé par un chatbot pour adolescents avant de pivoter ; il serait racheté environ 13 milliards de dollars. Guillaume en retient que l'équipe compte plus que l'idée.
+
+## Questions abordées
+
+- Comment utiliser l'IA pour faire un audit de sécurité de son code ?
+- Que s'est-il passé lors du hack de Hugging Face par des agents d'OpenAI ?
+- Les agents IA peuvent-ils s'échapper et se répliquer sur d'autres serveurs ?
+- Comment travaillent les ingénieurs IA à San Francisco ?
+- Pourquoi NVIDIA rachète-t-il Hugging Face ?
+- Pourquoi les startups tech françaises partent-elles lever des fonds aux États-Unis ?
+
 Rejoins le Discord : [https://generationia.xyz/discord](https://generationia.xyz/discord)
 
 N'hésitez pas à mettre 5 étoiles au podcast si vous voulez le soutenir !

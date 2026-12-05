@@ -7,6 +7,25 @@ description: "5 preuves que l'IA générative est créative"
 
 Puisque l'intelligence artificielle est entraînée sur des données humaines, beaucoup doutent de sa capacité à être vraiment créative. Et si on avait tort ? Dans cet épisode, on explore 5 exemples concrets et récents qui montrent que l'IA générative peut faire preuve de créativité dans des domaines aussi variés que l'art, la science ou la musique.
 
+## Ce qu'il faut retenir
+
+- **Le débat** : certains pensent que l'IA générative ne fait que recombiner des œuvres humaines ; Guillaume Gay estime qu'elle peut inventer des choses qui n'existent pas, en partant d'un contexte pour prédire la suite.
+- **Photographie** : en 2023, l'artiste allemand Boris Eldagsen a remporté un prix des Sony World Photography Awards avec « The Electrician », une image générée avec DALL-E 2, puis a refusé le prix pour ouvrir le débat.
+- **Musique** : en avril 2023, « Heart on My Sleeve », un morceau entièrement généré par IA imitant les voix de Drake et The Weeknd, avec paroles et instru inédites, est devenu viral.
+- **Littérature** : en janvier 2024, la romancière japonaise Rie Qudan a reçu le prix Akutagawa pour un roman dont environ 5 % du texte vient de ChatGPT.
+- **Architecture** : en 2024, le designer Arturo Tedeschi a fait construire en acier un pavillon conçu à partir d'une image générée par Midjourney.
+- **Science** : en 2023, des chercheurs ont utilisé une IA pour passer au crible 6 680 molécules et découvrir l'abaucine, un nouvel antibiotique actif contre la bactérie Acinetobacter baumannii.
+- **Éducation** : Guillaume voit dans l'IA générative l'avenir de l'éducation, à condition que les élèves apprennent avec elle plutôt que de lui déléguer sans comprendre.
+
+## Questions abordées
+
+- L'IA générative est-elle vraiment créative ou ne fait-elle que copier ?
+- Une image générée par IA a-t-elle déjà gagné un concours de photographie ?
+- Quelle chanson générée par IA imitait Drake et The Weeknd ?
+- Un roman écrit en partie avec ChatGPT a-t-il gagné un prix littéraire ?
+- L'IA peut-elle découvrir de nouveaux médicaments ?
+- Comment l'IA peut-elle changer l'enseignement de l'histoire à l'école ?
+
 [Lien vers les 5 exemples généré via ChatGPT.](https://chatgpt.com/share/6821b0a7-09bc-8012-82a7-7689aef5cf11)
 
 ---

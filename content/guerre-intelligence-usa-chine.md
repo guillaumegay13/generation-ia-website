@@ -7,6 +7,25 @@ description: "La guerre de l'intelligence : États-Unis vs Chine"
 
 Les modèles d'IA sont devenus une véritable arme géopolitique. Récemment, Trump a interdit la commercialisation du modèle d'Anthropic Claude Fable 5. La Chine va désormais également restreindre l'utilisation de ses meilleurs modèles d'IA. Les modèles open source, eux, continuent de se développer et couvrent désormais la plupart des cas d'utilisation.
 
+## Ce qu'il faut retenir
+
+- **L'IA, arme géopolitique** : le gouvernement américain a bloqué le déploiement du modèle Claude Fable 5 d'Anthropic avant de l'autoriser à nouveau ; pour Guillaume Gay, c'est la première fois qu'un modèle d'IA devient ouvertement une arme géopolitique.
+- **Deux stratégies opposées** : les États-Unis misent sur des modèles fermés, la Chine sur l'open source ; le gouvernement chinois prévoit lui aussi de restreindre l'accès à ses meilleurs modèles.
+- **L'open source suffit pour la plupart des tâches** : selon Guillaume, les modèles open source comme GLM 5.2 de Z.ai couvrent environ 90 % des tâches du quotidien ; les modèles frontières restent utiles pour des tâches pointues comme les mathématiques.
+- **Ne pas mettre tous ses œufs dans le même panier** : Guillaume conseille aux entreprises de se connecter à plusieurs fournisseurs, car un modèle peut être retiré du jour au lendemain ; le niveau ultime est de fine-tuner un modèle sur ses propres données.
+- **Du prompt engineering au loop engineering** : après le prompt engineering et le context engineering, le loop engineering consiste à donner un objectif, un temps ou un budget à un agent comme Claude Code, qui crée lui-même ses prompts et itère jusqu'au résultat.
+- **Google et SpaceX AI favoris à long terme** : Guillaume pense qu'ils domineront Anthropic et OpenAI grâce à leur infrastructure (TPU pour Google, data centers pour SpaceX, qui a racheté Cursor et sorti Grok 4.5).
+- **Mistral se tourne vers l'infrastructure** : Mistral AI se concentre sur l'infrastructure et la robotique, a racheté la startup Koyeb et avait sorti Voxtral, l'un des meilleurs modèles speech-to-text open source.
+
+## Questions abordées
+
+- Pourquoi l'IA est-elle devenue une arme géopolitique entre les États-Unis et la Chine ?
+- Les modèles d'IA open source sont-ils suffisants pour une entreprise ?
+- Comment une entreprise peut-elle réduire sa dépendance à un fournisseur d'IA comme Anthropic ?
+- Qu'est-ce que le loop engineering ?
+- Qui va gagner la course à l'IA entre Google, SpaceX AI, OpenAI et Anthropic ?
+- Où en est Mistral AI face aux modèles américains et chinois ?
+
 Une question ? Contacte moi : guillaume.gay@protonmail.com
 
 *Transcription brute générée automatiquement par Whisper — peut contenir des imprécisions.*

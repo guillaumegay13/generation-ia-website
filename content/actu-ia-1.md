@@ -9,6 +9,25 @@ Dans cet épisode, nous passons en revue les actualités marquantes de l'intelli
 
 Un condensé rapide et accessible pour rester à jour sur l'évolution de l'IA générative.
 
+## Ce qu'il faut retenir
+
+- **Manus** : un outil d'agents IA asynchrones qui exécute plusieurs tâches en arrière-plan ; Guillaume Gay lui a fait écrire les scripts de trois épisodes à partir des transcriptions du podcast.
+- **OpenAI reste sous contrôle non lucratif** : le 5 mai 2025, OpenAI a annoncé que son entité mère à but non lucratif continuerait de contrôler la nouvelle Public Benefit Corporation, malgré les critiques et le procès intenté par Elon Musk.
+- **Le Chat Entreprise de Mistral** : le 7 mai 2025, Mistral AI a lancé la version entreprise de son assistant, basée sur Mistral Medium 3 ; selon Arthur Mensch, l'entreprise a triplé son chiffre d'affaires en 100 jours.
+- **Gemini 2.5 Pro I/O Edition** : le 6 mai 2025, Google DeepMind a présenté une version de Gemini 2.5 Pro axée sur le code, en tête des benchmarks de programmation ; Guillaume utilise les modèles 2.5 Pro dans Cursor.
+- **Prédiction de SoftBank** : le fondateur et CEO de SoftBank estime qu'une super intelligence artificielle dépassera l'intelligence humaine d'ici 10 ans.
+- **Bugs des assistants** : OpenAI a annulé une mise à jour de ChatGPT jugée trop servile, et en mai 2025 Grok, le chatbot de xAI, a évoqué sans raison un prétendu « génocide blanc » en Afrique du Sud dans ses réponses sur X.
+- **Écrire un bon prompt** : Guillaume le décompose en quatre parties, le rôle, le contexte, les instructions et le format de sortie.
+
+## Questions abordées
+
+- Qu'est-ce que Manus AI et à quoi sert un agent IA asynchrone ?
+- OpenAI est-elle toujours une organisation à but non lucratif ?
+- Qu'est-ce que Le Chat Entreprise de Mistral AI ?
+- Pourquoi OpenAI a-t-il annulé une mise à jour de ChatGPT trop servile ?
+- Que s'est-il passé avec Grok et le « génocide blanc » en mai 2025 ?
+- Comment structurer un bon prompt pour une IA ?
+
 Intéressé(e) par le statut d'indépendant ? Contacte-moi pour en savoir plus : guillaume.gay@protonmail.com.
 
 ---

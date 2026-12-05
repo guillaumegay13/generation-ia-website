@@ -7,6 +7,25 @@ description: "Tout savoir sur Claude Code (skills, Mythos, leak code source, etc
 
 Beaucoup de gens parlent de Claude Code mais peu expliquent comment ils l'utilisent. Cet outil, dont le code source a fuité récemment, est-il révolutionnaire ? Et comment pouvons-nous en tirer parti concrètement ? Nous allons faire un tour d'horizon dans cet épisode.
 
+## Ce qu'il faut retenir
+
+- **Outil, pas modèle** : Claude Code est un outil d'Anthropic, en ligne de commande et désormais sur le web, qui orchestre les modèles Claude (Opus, Sonnet) ; Claude Cowork reprend la même logique pour les équipes non techniques, comme le marketing.
+- **Avantage compétitif** : selon Guillaume Gay, la force de Claude Code est l'accès aux modèles d'Anthropic, comme Claude Opus 4.6 et sa fenêtre de contexte d'un million de tokens, pour un abonnement fixe de 20, 100 ou 200 dollars par mois, bien moins cher que l'API.
+- **Codex** : Guillaume utilise les deux outils mais préfère en ce moment Codex d'OpenAI, avec GPT-5.4, dont il juge le code de meilleure qualité ; OpenCode est cité comme alternative open source.
+- **Fuite du code source** : elle a montré qu'un tel outil est une lourde plomberie d'orchestration (sous-agents, prompts, techniques non IA), loin d'une IA générale qui ferait tout en une requête.
+- **Skills** : ce sont des fichiers Markdown décrivant un process, avec des scripts optionnels pour obtenir des résultats déterministes ; on les trouve sur skills.sh (plus de 90 000 skills, dont Find Skills) ou dans le dépôt gstack de Garry Tan, président de Y Combinator.
+- **Créer ses propres skills** : c'est la recommandation principale ; Guillaume en a créé pour déployer le back-end de MyTrainer et publier une version sur l'App Store et le Play Store.
+- **Claude Mythos et ARC-AGI-3** : Anthropic retient pour l'instant ce modèle jugé trop dangereux pour la cybersécurité, et le nouveau benchmark ARC-AGI-3 de François Chollet relance la mesure des progrès, les meilleurs modèles n'y obtenant qu'environ 1 % à sa sortie.
+
+## Questions abordées
+
+- Qu'est-ce que Claude Code et à qui s'adresse-t-il ?
+- Quelle différence entre Claude Code et Claude Cowork ?
+- Faut-il utiliser Claude Code ou Codex pour coder ?
+- Que sont les skills de Claude Code et comment les installer ?
+- Comment créer ses propres skills pour automatiser ses process ?
+- Qu'est-ce que Claude Mythos et pourquoi n'est-il pas encore sorti ?
+
 [skills.sh](http://skills.sh) - marketplace de skills
 
 gstack [https://github.com/garrytan/gstack](https://github.com/garrytan/gstack) : skills de Garry Tan

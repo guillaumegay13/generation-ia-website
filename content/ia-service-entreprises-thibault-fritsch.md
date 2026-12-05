@@ -7,6 +7,25 @@ description: "L'IA au service des entreprises - avec Thibault Fritsch"
 
 Dans ce nouvel épisode de Génération IA, je reçois Thibault Fritsch, fondateur de RobinHood, un cabinet qui accompagne les PME et les ETI dans l'implantation stratégique de l'intelligence artificielle. Au programme : les vraies problématiques d'intégration de l'IA en entreprise, la méthode en 3 étapes (structurer la donnée, assister le collaborateur, déployer des agents autonomes), les pièges à éviter, et comment mesurer le ROI réel d'un projet IA.
 
+## Ce qu'il faut retenir
+
+- **Un pivot subi** : l'agence de marketing digital de Thibault Fritsch, spécialisée dans les réseaux sociaux, a perdu 80 % de son chiffre d'affaires en un an avec l'arrivée de ChatGPT ; il a alors pivoté vers RobinHood, un cabinet qui accompagne les PME et ETI dans l'intégration de l'IA.
+- **Auditer avant d'automatiser** : selon Thibault, vouloir « automatiser sa boîte mail » traite souvent un symptôme ; RobinHood commence par un audit qui compare le process imaginé par la direction et la réalité du terrain, en s'appuyant notamment sur la théorie des contraintes de Goldratt.
+- **Trop d'outils tue l'efficacité** : il cite un cabinet d'expertise comptable d'une trentaine de collaborateurs qui utilisait 28 outils différents, avec des doubles ou triples saisies et un risque d'erreur colossal.
+- **Le vibe coding change la donne** : pour Thibault, un SaaS couvre au mieux 80 % des besoins d'une entreprise ; développer des outils métier sur mesure avec l'IA devient abordable, et les logiciels doivent désormais prévoir une API, voire un serveur MCP.
+- **Être propriétaire de ses données** : chez RobinHood, la base de vérité est une base PostgreSQL sur leurs propres serveurs, pour limiter la dépendance aux outils tiers ; Thibault juge la propriété des données plus importante que leur confidentialité.
+- **Budget et productivité** : chaque collaborateur de RobinHood dispose de 200 euros par mois pour le fournisseur d'IA de son choix, et l'entreprise mesure un gain de productivité de deux fois et demie ; Thibault conseille des outils compatibles avec plusieurs modèles pour ne pas dépendre d'un seul fournisseur.
+- **34 agents pour presque rien** : RobinHood fait tourner 34 agents pour sa communication (articles de blog, relations presse, recherche d'éditeur), avec des modèles locaux la nuit sur ses serveurs inutilisés et des modèles gratuits via OpenRouter en journée.
+
+## Questions abordées
+
+- Comment intégrer l'IA dans une PME ?
+- Par où commencer un projet d'IA en entreprise ?
+- Faut-il remplacer ses logiciels SaaS par des outils développés avec l'IA ?
+- Combien coûte l'IA pour une entreprise et comment réduire ce coût ?
+- Comment éviter de dépendre d'un seul fournisseur d'IA ?
+- L'IA va-t-elle détruire des emplois dans les métiers du service ?
+
 *Transcription brute générée automatiquement par Whisper — peut contenir des imprécisions.*
 
 ---

@@ -9,6 +9,25 @@ Dans cet épisode, nous passons en revue les actualités marquantes de l'intelli
 
 Un condensé rapide et accessible pour rester à jour sur l'évolution de l'IA générative
 
+## Ce qu'il faut retenir
+
+- **Agents IA** : à l'occasion du lancement des agents et de l'Agents API de Mistral en 2025, Guillaume Gay explique qu'un agent se connecte à des outils et itère, avec l'exemple d'un agent qui réserve tout un voyage à l'île Maurice.
+- **MCP** : le Model Context Protocol, standardisé par Anthropic, permet à une entreprise d'exposer certaines données à des IA externes, comme les disponibilités d'hôtels, sans exposer les données clients.
+- **MyTrainer IA** : en juin 2025, Guillaume lance son application de coaching sportif et nutritionnel, conçue avec un coach de haut niveau en plus de 40 versions, avec un chat agent connecté aux données de l'utilisateur et des bilans toutes les quatre semaines.
+- **Veo 3** : le modèle de Google génère des vidéos avec un audio synchronisé, mais son coût reste élevé et les démos ont parfois déçu.
+- **Prix de l'IA** : en juin 2025, OpenAI baisse de 80 % le prix de son modèle de raisonnement o3 avant la sortie d'o3-pro ; Guillaume compare la stratégie des laboratoires à celle d'Uber, qui a longtemps vendu à perte.
+- **Pari sur la baisse des prix** : chaque nouvel utilisateur de MyTrainer lui coûte alors environ 2 euros pour générer ses programmes, un coût qu'il accepte en pariant sur la baisse du prix des modèles.
+- **Évaluation des modèles** : Guillaume a construit un outil interne pour comparer un prompt sur 5 à 10 modèles, puis fait juger les résultats par un coach ; il considère l'évaluation comme le nerf de la guerre.
+
+## Questions abordées
+
+- Quelle est la différence entre une IA et un agent IA ?
+- Qu'est-ce que le protocole MCP (Model Context Protocol) ?
+- Comment fonctionne une application de coaching sportif par IA comme MyTrainer ?
+- Pourquoi le prix des modèles d'IA baisse-t-il avec le temps ?
+- Comment évaluer et comparer les modèles d'IA pour son application ?
+- Que vaut Google Veo 3 pour générer des vidéos ?
+
 Pour tester mon application : [https://mytrainerapp.io/fr/](https://mytrainerapp.io/fr/)
 
 Une question ? Contacte-moi : guillaume.gay@protonmail.com.

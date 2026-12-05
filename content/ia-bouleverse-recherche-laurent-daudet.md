@@ -11,6 +11,25 @@ Avec Laurent Daudet, directeur exécutif de l'IA à l'École normale supérieure
 
 GPT-3 avant ChatGPT, agents IA, molécules inventées en deux jours au lieu d'une thèse, explosion du nombre de publications : la recherche accélère. Et cet été, OpenAI a lancé 10 000 agents pendant 88 heures sur Navier-Stokes, un des problèmes du millénaire. Une prouesse… mais aussi des méthodes qui ont choqué la communauté mathématique. Force brute ou vraie intelligence ? Peut-on encore comprendre le raisonnement des modèles ? Faut-il ralentir l'IA ? Et comment apprendre quand une IA peut tout faire à ta place ?
 
+## Ce qu'il faut retenir
+
+- **GPT-3 avant ChatGPT** : chez LightOn, Laurent Daudet et son équipe ont eu leur déclic avec GPT-3 en mai 2020 ; selon lui, la vraie surprise de ChatGPT, fin novembre 2022, a été la réaction du monde entier, y compris d'OpenAI.
+- **Une recherche accélérée** : les chercheurs utilisent l'IA générative pour la veille bibliographique, l'écriture d'articles et le code ; en chimie, selon Laurent Daudet, un travail sur une molécule qui prenait une thèse de trois ans peut se faire en deux jours.
+- **Trop de publications** : l'IA fait exploser le nombre d'articles scientifiques, au point qu'il n'y a plus assez de relecteurs pour les évaluer.
+- **Navier-Stokes** : OpenAI a lancé 10 000 agents pendant 88 heures et trouvé un cas où le fluide atteint une vitesse infinie en un temps fini, avec une preuve formelle en Lean ; Laurent Daudet souligne que l'article de 150 pages est presque illisible et ne cite pas les autres chercheurs, ce qui a choqué la communauté mathématique.
+- **Une réponse des mathématiciens** : un groupe de neuf mathématiciens, coordonné par Princeton et incluant le directeur du département de mathématiques de l'ENS, va proposer des règles d'éthique à OpenAI, Anthropic et Google.
+- **Ralentir sans fermer la porte** : Laurent Daudet ne fait pas confiance à trois ou quatre entreprises pour fixer seules les règles de sécurité ; il défend des modèles ouverts (open weight ou open source) et des organisations à but non lucratif capables de produire des modèles de pointe.
+- **Apprendre avec l'IA** : selon lui, un étudiant ne doit pas faire faire à un LLM ce qu'il ne sait pas faire lui-même, et chacun devrait dire clairement quand et comment il a utilisé l'IA.
+
+## Questions abordées
+
+- Comment l'IA change-t-elle la recherche scientifique ?
+- L'IA a-t-elle résolu le problème de Navier-Stokes ?
+- Qu'est-ce que Lean et à quoi sert une preuve formelle ?
+- Faut-il ralentir le développement de l'IA ?
+- Les étudiants doivent-ils utiliser l'IA pour apprendre ?
+- Un écrivain a-t-il le droit d'utiliser l'IA pour écrire un roman ?
+
 Tous mes liens : [https://taap.it/guillaumegay](https://taap.it/guillaumegay)
 
 *Transcription brute générée automatiquement par Whisper — peut contenir des imprécisions.*

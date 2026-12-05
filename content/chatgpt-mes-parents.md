@@ -11,6 +11,25 @@ Reprenons les bases de cette révolution avec l'outil numéro 1 de productivité
 
 Historique, fonctionnalités, interface, cas d'usages.. On passe cet outil en revue !
 
+## Ce qu'il faut retenir
+
+- **Convaincre ses parents** : pour montrer la puissance de ChatGPT à des proches réticents, Guillaume Gay conseille d'activer le mode vocal et de demander un poème avec des rimes sur un thème qui leur parle.
+- **Un peu d'histoire** : ChatGPT a été lancé fin 2022 par OpenAI, plus de deux ans après le premier modèle GPT puissant, et a atteint un million d'utilisateurs en quelques jours.
+- **Une diffusion horizontale** : Guillaume compare l'IA générative à l'électricité et à Internet, accessibles à tous, et craint un fossé entre ceux qui l'utilisent et les autres.
+- **Développeurs** : Guillaume, ingénieur informatique, explique qu'il n'écrit presque plus de code lui-même et qu'un développeur senior avec l'IA travaille comme s'il encadrait 4 à 5 développeurs juniors.
+- **L'interface en avril 2025** : dictée vocale, mode conversationnel, ajout d'images et de fichiers, choix du modèle (GPT-4o, o3, o4-mini, GPT-4.5), recherche web, recherche approfondie, création d'images, bibliothèque, projets et GPT personnalisés.
+- **Hallucinations** : ChatGPT peut affirmer des erreurs avec assurance ; Guillaume rappelle de vérifier les informations importantes et de soigner ses prompts pour limiter ce risque.
+- **Dire merci à ChatGPT** : selon Sam Altman, les « merci » des utilisateurs coûtent des millions de dollars à OpenAI, car chaque réponse a un coût ; Guillaume préfère rester poli.
+
+## Questions abordées
+
+- Comment expliquer ChatGPT à ses parents ?
+- Quelles sont les fonctionnalités de ChatGPT et à quoi servent-elles ?
+- Qu'est-ce qu'un modèle d'IA et lequel choisir dans ChatGPT ?
+- Qu'est-ce qu'une hallucination de ChatGPT ?
+- Faut-il dire merci à ChatGPT ?
+- À quoi sert la recherche approfondie de ChatGPT ?
+
 Une question ? Contacte moi : guillaume.gay@protonmail.com
 
 ---

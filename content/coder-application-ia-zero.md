@@ -9,6 +9,24 @@ Est-il vraiment possible de créer une application web ou mobile complète en pa
 
 Dans cet épisode de Génération IA, Frédéric nous raconte comment il a développé sa propre application sans expérience préalable en programmation, uniquement aidé par l'IA. Il partage son expérience, ses doutes, ses erreurs, mais aussi ses victoires inattendues.
 
+## Ce qu'il faut retenir
+
+- **Le projet** : Frédéric, 48 ans, fonctionnaire dans un collège et sans formation de développeur, a voulu créer un écran d'affichage dynamique (menus de la cantine, météo, diaporama) pour remplacer les feuilles photocopiées.
+- **Les débuts** : il a d'abord avancé avec des tutos YouTube, VS Code et du code copié-collé depuis ChatGPT dans un seul gros fichier, une approche qui fonctionnait mais cassait au moindre changement.
+- **Le passage à Cursor** : Guillaume Gay lui a installé Cursor, un éditeur basé sur VS Code avec l'IA intégrée, pour restructurer le code en fichiers séparés, puis l'a formé en une journée ; Frédéric a ensuite créé seul un éditeur de diaporama avec espace administrateur.
+- **Les limites** : le déploiement sur Vercel a vite atteint les quotas gratuits (environ 50 000 requêtes) ; Frédéric a dû tout recoder en PHP pour l'héberger chez IONOS, et sans bases en code il dit tourner en rond quand l'IA se trompe.
+- **Conseils pratiques** : garder les outils qu'on maîtrise déjà, relire les changements proposés par l'IA, et placer dans le projet un fichier texte d'objectifs pour que l'IA ne perde pas le fil.
+- **Choisir son modèle** : Frédéric code avec Claude 3.5 Sonnet dans Cursor ; Guillaume rappelle que Cursor permet de changer de modèle (Claude, GPT, Gemini) quand les résultats ne conviennent plus, les plus récents étant facturés à l'usage.
+- **Nouveaux projets** : un éditeur d'animations en pixels auquel jouent ses enfants, et un outil qui génère par IA des menus de cantine équilibrés selon les règles nutritionnelles du département.
+
+## Questions abordées
+
+- Peut-on créer une application avec l'IA sans savoir coder ?
+- Qu'est-ce que Cursor et comment l'utiliser quand on débute ?
+- Quelles sont les limites de l'IA pour un développeur débutant ?
+- Combien coûte le développement d'une application avec l'IA ?
+- Comment éviter que l'IA tourne en rond quand on code avec elle ?
+
 ---
 
 ## Transcription
