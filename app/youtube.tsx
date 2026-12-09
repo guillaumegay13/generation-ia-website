@@ -1,6 +1,7 @@
 // YouTube video link per episode (slug -> watch URL).
 // Single source of truth shared by the homepage list and article pages.
 export const YOUTUBE_LINKS: Record<string, string> = {
+  "recommande-chatgpt-paul-vengeons": "https://youtu.be/qQOxMOP96lc",
   "ia-metier-developpeur-bruno-perez": "https://youtu.be/Sj2S1mF77zE",
   "merci-claude": "https://youtu.be/FRBqwWnq3Pk",
   "affaire-jensen-huang": "https://youtu.be/nGLa9pCtpB0",
