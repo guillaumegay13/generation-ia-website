@@ -118,7 +118,7 @@ export default async function ArticlePage({ params }: Props) {
       />
 
       <div className={wrapClass}>
-        <div className="rise flex items-center gap-5 py-6 [animation-delay:.1s]">
+        <div className="rise flex flex-wrap items-center gap-5 py-6 [animation-delay:.1s]">
           {ep.youtubeId ? (
             <PlayEpisodeButton />
           ) : (
@@ -127,6 +127,11 @@ export default async function ArticlePage({ params }: Props) {
             </a>
           )}
           <ShareButton title={ep.title} />
+          {/* On mobile the sidebar falls below the article: repeat the platforms here. */}
+          <div className="flex w-full items-center gap-2 md:hidden">
+            <span className="text-sm font-semibold text-subdued">Écouter sur</span>
+            <PlatformLinks variant="icons" />
+          </div>
         </div>
 
         <div className="grid gap-8 pb-20 md:grid-cols-[minmax(0,1fr)_300px] md:gap-12">
