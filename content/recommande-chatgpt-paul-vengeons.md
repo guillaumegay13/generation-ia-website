@@ -5,7 +5,7 @@ duration: 58
 description: "Comment être recommandé par ChatGPT ? (avec Paul Vengeons)"
 ---
 
-Paul Vengeons est consultant SEO depuis 2020 et cofondateur de ChatSEO. Il explique comment ChatGPT choisit les marques qu'il recommande, et pourquoi un bon GEO commence par un bon SEO.
+Paul Vengeons est consultant SEO depuis 2020 et cofondateur de [ChatSEO](https://chatseo.app). Il explique comment ChatGPT choisit les marques qu'il recommande, et pourquoi un bon GEO commence par un bon SEO.
 
 On parle de blogs, de mots-clés, de contenus écrits avec l'IA, de query fan-out, de classements GEO, du llms.txt et de l'outil gratuit de Bing pour suivre sa visibilité dans les IA.
 
