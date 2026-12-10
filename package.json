@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "eslint",
     "indexnow": "node scripts/indexnow.mjs",
-    "mediakit": "node scripts/mediakit.mjs"
+    "mediakit": "node scripts/mediakit.mjs",
+    "platform-links": "node scripts/platform-links.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",

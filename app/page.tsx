@@ -155,8 +155,13 @@ export default function Home() {
           >
             S&apos;abonner
           </a>
-          <div className="w-full sm:ml-auto sm:w-auto">
+          <div className="hidden md:ml-auto md:block">
             <PlatformLinks variant="icons" />
+          </div>
+          {/* Mobile visitors mostly come from the TikTok/Instagram bio link: big link-tree buttons. */}
+          <div className="w-full md:hidden">
+            <h2 className="mb-2.5 font-bold">Écouter sur</h2>
+            <PlatformLinks variant="buttons" />
           </div>
         </div>
 

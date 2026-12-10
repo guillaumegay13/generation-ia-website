@@ -6,7 +6,7 @@ import Footer from "../../components/Footer";
 import Hero from "../../components/Hero";
 import { ChevronIcon, PlayIcon } from "../../components/icons";
 import Markdown from "../../components/Markdown";
-import PlatformLinks, { COMMUNITY, PLATFORMS } from "../../components/PlatformLinks";
+import PlatformLinks, { COMMUNITY, platformsFor } from "../../components/PlatformLinks";
 import ShareButton from "../../components/ShareButton";
 import TopBar from "../../components/TopBar";
 import { playButtonClass, wrapClass } from "../../components/ui";
@@ -58,7 +58,8 @@ export default async function ArticlePage({ params }: Props) {
   const ep = getEpisode(slug);
   if (!ep) notFound();
 
-  const spotify = PLATFORMS.find((p) => p.name === "Spotify")!.url;
+  const platforms = platformsFor(ep.slug, ep.youtubeId);
+  const spotify = platforms.find((p) => p.name === "Spotify")!.url;
   const url = `${SITE_URL}/articles/${ep.slug}`;
   const host = { "@type": "Person", "@id": `${SITE_URL}/#host`, name: HOST_NAME };
   const structured = {
@@ -127,10 +128,10 @@ export default async function ArticlePage({ params }: Props) {
             </a>
           )}
           <ShareButton title={ep.title} />
-          {/* On mobile the sidebar falls below the article: repeat the platforms here. */}
-          <div className="flex w-full items-center gap-2 md:hidden">
-            <span className="text-sm font-semibold text-subdued">Écouter sur</span>
-            <PlatformLinks variant="icons" />
+          {/* On mobile the sidebar falls below the article: the platforms come first, link-tree style. */}
+          <div className="w-full md:hidden">
+            <h2 className="mb-2.5 font-bold">Écouter l&apos;épisode sur</h2>
+            <PlatformLinks variant="buttons" items={platforms} />
           </div>
         </div>
 
@@ -190,7 +191,7 @@ export default async function ArticlePage({ params }: Props) {
 
           <aside className="self-start rounded-xl bg-surface p-5 md:sticky md:top-21">
             <h2 className="mb-2.5 font-bold">Écouter sur</h2>
-            <PlatformLinks variant="list" />
+            <PlatformLinks variant="list" items={platforms} />
             <h2 className="mt-5 mb-2.5 border-t border-line pt-5 font-bold">Communauté</h2>
             <PlatformLinks variant="list" items={COMMUNITY} />
           </aside>

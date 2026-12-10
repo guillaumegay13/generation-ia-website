@@ -15,6 +15,8 @@ Each episode is one file in `content/<slug>.md`. The homepage list and the artic
   - `## Questions abordées`: 4–6 bullets, each a question a listener would type into ChatGPT or Google, ending with "?".
   The bullets also feed the episode JSON-LD (`abstract`), `/llms-full.txt` and the "À écouter ensuite" links.
 - YouTube link: add the slug to `app/youtube.tsx`. Without one, the page shows the cover and no player.
+- Platform links: `lib/platform-links.json` holds each episode's Spotify, Apple Podcasts and Deezer URL, so the "Écouter sur" buttons open the episode, not the show. Run `npm run platform-links` once the episode is on the platforms and commit the JSON. Spotify has no keyless API: the script only reads the latest episode, so run it before the next release. A missing link falls back to the show page.
+- On mobile, the homepage and episode pages show the platforms as big colored buttons near the top (variant `buttons` of `PlatformLinks`): mobile visitors mostly arrive from the TikTok/Instagram bio link, and the goal is to send them to their listening app.
 - A guest is detected from `avec <Prénom Nom>` in the title (capitalized name; "avec un agent IA" is not a guest).
 
 ## SEO
