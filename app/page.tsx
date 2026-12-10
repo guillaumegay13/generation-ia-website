@@ -1,7 +1,9 @@
 import Image from "next/image";
+import { Fragment } from "react";
 import Link from "next/link";
 import Footer from "./components/Footer";
 import Hero from "./components/Hero";
+import NewsletterSignup from "./components/NewsletterSignup";
 import { PlayIcon } from "./components/icons";
 import PlatformLinks, { BrandMark, COMMUNITY } from "./components/PlatformLinks";
 import TopBar from "./components/TopBar";
@@ -191,12 +193,22 @@ export default function Home() {
             <h2 className="mt-2 mb-3 text-2xl font-bold tracking-tight">Tous les épisodes</h2>
             <ol>
               {episodes.map((ep, i) => (
-                <EpisodeRow key={ep.slug} ep={ep} isLatest={i === 0} index={i} />
+                <Fragment key={ep.slug}>
+                  <EpisodeRow ep={ep} isLatest={i === 0} index={i} />
+                  {/* On mobile the sidebar falls below the whole list: show the sign-up after a few episodes. */}
+                  {i === 2 && (
+                    <li className="py-4 md:hidden">
+                      <NewsletterSignup source="accueil-mobile" />
+                    </li>
+                  )}
+                </Fragment>
               ))}
             </ol>
           </section>
 
-          <aside className="rise self-start rounded-xl bg-surface p-5 [animation-delay:.15s] md:sticky md:top-21">
+          <div className="rise flex flex-col gap-4 self-start [animation-delay:.15s] md:sticky md:top-21">
+          <NewsletterSignup source="accueil" className="hidden md:block" />
+          <aside className="rounded-xl bg-surface p-5">
             <h2 className="mb-2.5 font-bold">À propos</h2>
             <p className="text-sm leading-relaxed text-subdued">{ABOUT}</p>
             <div className="mt-4 flex flex-wrap gap-2">
@@ -260,6 +272,7 @@ export default function Home() {
               </div>
             </div>
           </aside>
+          </div>
         </div>
 
         <section id="faq" className="scroll-mt-20 border-t border-line pt-10 pb-20">

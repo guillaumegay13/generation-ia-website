@@ -6,6 +6,7 @@ import Footer from "../../components/Footer";
 import Hero from "../../components/Hero";
 import { ChevronIcon, PlayIcon } from "../../components/icons";
 import Markdown from "../../components/Markdown";
+import NewsletterSignup from "../../components/NewsletterSignup";
 import PlatformLinks, { COMMUNITY, platformsFor } from "../../components/PlatformLinks";
 import ShareButton from "../../components/ShareButton";
 import TopBar from "../../components/TopBar";
@@ -141,6 +142,7 @@ export default async function ArticlePage({ params }: Props) {
             <div className="max-w-[65ch]">
               <Markdown source={ep.intro} className="mb-4 text-[17px] leading-[1.65] text-[#d9d9d9]" />
             </div>
+            <NewsletterSignup source={`episode:${ep.slug}`} className="mt-8 max-w-[65ch]" />
 
             {ep.transcript && (
               <details id="transcription" className="group mt-8 scroll-mt-20 border-t border-line">

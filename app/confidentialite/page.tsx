@@ -10,10 +10,10 @@ export const metadata: Metadata = {
 
 export default function Confidentialite() {
   return (
-    <LegalPage title="Politique de confidentialité" updated="4 novembre 2026">
+    <LegalPage title="Politique de confidentialité" updated="10 décembre 2026">
       <p className="mt-8">
-        En bref : ce site ne dépose aucun cookie, ne vous demande aucune donnée et ne mesure son audience que de
-        façon anonyme.
+        En bref : ce site ne dépose aucun cookie et ne mesure son audience que de façon anonyme. La seule donnée
+        qu&apos;il vous demande est votre adresse e-mail, si vous vous inscrivez à la newsletter.
       </p>
 
       <h2>Responsable du traitement</h2>
@@ -31,6 +31,23 @@ export default function Confidentialite() {
       <p>
         Base légale : intérêt légitime à connaître l&apos;audience du site (art. 6.1.f du RGPD). Cette mesure étant
         anonyme et sans cookie, elle ne nécessite pas votre consentement.
+      </p>
+
+      <h2 id="newsletter">Newsletter</h2>
+      <p>
+        Si vous vous inscrivez, nous conservons votre adresse e-mail, ainsi que la date et la page de votre
+        inscription, pour vous envoyer un e-mail à chaque nouvel épisode. Rien d&apos;autre, et votre adresse
+        n&apos;est jamais vendue ni partagée.
+      </p>
+      <p>
+        Base légale : votre consentement (art. 6.1.a du RGPD), donné en remplissant le formulaire. Vous pouvez le
+        retirer à tout moment avec le lien « Se désinscrire » présent dans chaque e-mail : votre adresse est alors
+        supprimée de la liste. Seule une trace de la désinscription est gardée, pour ne plus jamais vous écrire.
+      </p>
+      <p>
+        Les e-mails sont envoyés avec Send Again, via Amazon Web Services (Amazon SES, région Paris). Pour mesurer
+        l&apos;audience de la newsletter, l&apos;outil enregistre l&apos;ouverture des e-mails et les clics sur leurs
+        liens. Vos données sont conservées tant que vous êtes inscrit, et supprimées à votre désinscription.
       </p>
 
       <h2>Hébergement</h2>
