@@ -13,6 +13,7 @@ export const PLATFORMS = [
   },
   {
     name: "Apple Podcasts",
+    short: "Apple",
     url: "https://podcasts.apple.com/us/podcast/g%C3%A9n%C3%A9ration-ia/id1811120641",
     color: "#A855F7",
     // White fill behind the mark so its cutouts read white, as in the real logo.
@@ -81,7 +82,7 @@ export const COMMUNITY = [
   },
 ];
 
-type Platform = { name: string; url: string; color: string; path: string; backdrop?: string; label?: string };
+type Platform = { name: string; short?: string; url: string; color: string; path: string; backdrop?: string; label?: string };
 
 // Per-episode URLs, filled by `npm run platform-links`.
 const EPISODE_URLS: Record<string, { apple?: string; spotify?: string; deezer?: string }> = episodeLinks;
@@ -114,7 +115,7 @@ export function BrandMark({ p, colored, className = "size-[22px]" }: { p: Platfo
 /**
  * "icons": compact grey marks that take their brand color on hover (show header).
  * "list": labelled rows with colored marks (episode sidebar).
- * "buttons": full-width colored buttons, link-tree style (mobile).
+ * "buttons": a row of 4 big colored tiles, link-tree style (mobile, above the fold).
  */
 export default function PlatformLinks({
   variant = "icons",
@@ -125,18 +126,18 @@ export default function PlatformLinks({
 }) {
   if (variant === "buttons") {
     return (
-      <div className="flex flex-col gap-2">
+      <div className="grid grid-cols-4 gap-2">
         {items.map((p) => (
           <a
             key={p.name}
             href={p.url}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex h-14 items-center gap-3.5 rounded-xl bg-surface px-4 text-base font-bold transition-colors hover:bg-surface-hover active:bg-surface-hover"
+            aria-label={`Écouter sur ${p.name}`}
+            className="flex flex-col items-center gap-1.5 rounded-xl bg-surface pt-3 pb-2.5 text-xs font-bold transition-colors hover:bg-surface-hover active:bg-surface-hover"
           >
-            <BrandMark p={p} colored className="size-7" />
-            {p.label ?? p.name}
-            <ExternalIcon className="ml-auto size-4 text-faint" />
+            <BrandMark p={p} colored className="size-9" />
+            {p.short ?? p.name}
           </a>
         ))}
       </div>

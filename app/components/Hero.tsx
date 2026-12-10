@@ -22,11 +22,11 @@ export default function Hero({
 }) {
   return (
     <section
-      className={`-mt-16 bg-linear-to-b to-background pt-20 pb-7 sm:pt-24 ${
+      className={`-mt-16 bg-linear-to-b to-background pt-20 pb-5 sm:pt-24 sm:pb-7 ${
         size === "show" ? "from-hero-from via-hero-via" : "from-hero-via via-hero-deep"
       }`}
     >
-      <div className={`${wrapClass} flex flex-col gap-5 sm:flex-row sm:items-end sm:gap-7`}>
+      <div className={`${wrapClass} flex flex-col gap-4 sm:flex-row sm:items-end sm:gap-7`}>
         {cover && (
           <Image
             src={cover}
@@ -34,7 +34,7 @@ export default function Hero({
             width={232}
             height={232}
             priority
-            className="rise size-44 self-center rounded-lg object-cover shadow-[0_8px_40px_rgba(0,0,0,.55)] sm:size-58 sm:self-auto"
+            className="rise size-28 self-center rounded-lg object-cover shadow-[0_8px_40px_rgba(0,0,0,.55)] sm:size-58 sm:self-auto"
           />
         )}
         <div className="rise [animation-delay:.05s]">

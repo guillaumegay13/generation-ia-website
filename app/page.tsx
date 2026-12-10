@@ -143,7 +143,7 @@ export default function Home() {
       />
 
       <div className={wrapClass}>
-        <div className="rise flex flex-wrap items-center gap-3.5 py-6 [animation-delay:.1s] sm:gap-5">
+        <div className="rise flex flex-wrap items-center gap-3.5 py-4 [animation-delay:.1s] sm:gap-5 sm:py-6">
           <Link href={`/articles/${latest.slug}`} aria-label="Écouter le dernier épisode" className={playButtonClass}>
             <PlayIcon className="ml-[3px] size-[22px]" />
           </Link>
