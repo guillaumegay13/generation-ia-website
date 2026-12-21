@@ -72,7 +72,7 @@ export default function Home() {
   const latest = episodes[0];
   const community = (name: string) => COMMUNITY.find((p) => p.name === name)!;
   const discord = community("Discord");
-  const socials = [community("TikTok"), community("Instagram")];
+  const socials = [community("TikTok"), community("Instagram"), community("Facebook")];
   const hostLinks = [community("LinkedIn"), community("GitHub"), community("X")];
   const hours = Math.round(episodes.reduce((sum, e) => sum + e.durationMin, 0) / 60);
 
@@ -227,7 +227,7 @@ export default function Home() {
               <BrandMark p={discord} colored />
               {discord.label}
             </a>
-            <div className="mt-2 grid grid-cols-2 gap-2">
+            <div className="mt-2 grid grid-cols-3 gap-2">
               {socials.map((p) => (
                 <a
                   key={p.name}
@@ -239,7 +239,6 @@ export default function Home() {
                   className="flex items-center justify-center gap-2 rounded-full bg-surface-hover px-3 py-2.5 text-sm font-bold transition-colors hover:bg-line"
                 >
                   <BrandMark p={p} colored />
-                  {p.name}
                 </a>
               ))}
             </div>
