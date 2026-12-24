@@ -26,7 +26,7 @@ const episodes = readdirSync(CONTENT)
   });
 
 // [{ date, title, url }] from each platform, newest first.
-const apple = (await (await fetch(`https://itunes.apple.com/lookup?id=${APPLE_ID}&entity=podcastEpisode&limit=200`)).json()).results
+const apple = (await (await fetch(`https://itunes.apple.com/lookup?id=${APPLE_ID}&country=us&entity=podcastEpisode&limit=200`)).json()).results
   .filter((r) => r.wrapperType === "podcastEpisode")
   .map((r) => ({ date: r.releaseDate.slice(0, 10), title: r.trackName, url: r.trackViewUrl.replace(/[?&]uo=\d+/, "") }));
 
