@@ -5,7 +5,7 @@ duration: 55
 description: "L'IA va-t-elle tuer le métier de développeur ? (avec Bruno Pérez)"
 ---
 
-L'IA va-t-elle tuer le métier de développeur ? Pas encore. Mais le métier tel qu'on le connaît est en train de disparaître. J'en parle avec Bruno Pérez, CEO de Manifest et développeur pendant 15 ans chez Buddyweb, l'agence qu'il a cofondée.
+L'IA va-t-elle tuer le métier de développeur ? Pas encore. Mais le métier tel qu'on le connaît est en train de disparaître. J'en parle avec Bruno Pérez, CEO de [Manifest](https://manifest.build) et développeur pendant 15 ans chez Buddyweb, l'agence qu'il a cofondée.
 
 On parle des software factories, des vibe coders, des compétences qui restent quand le code est « résolu », de la charge mentale de ceux qui orchestrent des agents, du paradoxe de Jevons, de la culture « AI-pilled » de la Silicon Valley, de la dépendance aux fournisseurs d'IA et des harness.
 

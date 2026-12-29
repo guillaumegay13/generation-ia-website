@@ -28,8 +28,6 @@ Dans cet épisode, j'ai le plaisir de recevoir Vincent Godbert pour parler d'ent
 
 Rejoins le Discord : [https://generationia.xyz/discord](https://generationia.xyz/discord)
 
-Pour suivre Vincent sur LinkedIn : [https://www.linkedin.com/in/vincentgodbert/](https://www.linkedin.com/in/vincentgodbert/)
-
 N'hésitez pas à mettre 5 étoiles au podcast si vous voulez le soutenir !
 
 *Transcription brute générée automatiquement par Whisper — peut contenir des imprécisions.*

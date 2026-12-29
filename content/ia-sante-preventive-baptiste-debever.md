@@ -5,7 +5,7 @@ duration: 45
 description: "Il construit la santé du futur (avec Baptiste Debever)"
 ---
 
-Baptiste Debever est cofondateur de Lucis, une startup européenne de santé préventive passée par Y Combinator. Il explique ce que l'IA change dans la prévention, et pourquoi poser ses questions à ChatGPT ne suffit pas.
+Baptiste Debever est cofondateur de [Lucis](https://www.lucis.life), une startup européenne de santé préventive passée par Y Combinator. Il explique ce que l'IA change dans la prévention, et pourquoi poser ses questions à ChatGPT ne suffit pas.
 
 On parle de prise de sang, de longévité, de médecins dans la boucle, de chatbots de santé, de données protégées et de la façon dont Lucis se construit un « cerveau » IA en interne.
 

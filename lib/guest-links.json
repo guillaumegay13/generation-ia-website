@@ -1,0 +1,49 @@
+{
+  "ia-sante-preventive-baptiste-debever": {
+    "role": "Cofondateur de Lucis",
+    "links": [
+      { "label": "Lucis, la santé préventive", "url": "https://www.lucis.life" },
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/bdebever", "profile": true },
+      { "label": "GBrain, le « cerveau » IA open source de Garry Tan", "url": "https://github.com/garrytan/gbrain" }
+    ]
+  },
+  "recommande-chatgpt-paul-vengeons": {
+    "role": "Consultant SEO, cofondateur de ChatSEO",
+    "links": [{ "label": "ChatSEO", "url": "https://chatseo.app" }]
+  },
+  "ia-metier-developpeur-bruno-perez": {
+    "role": "CEO de Manifest",
+    "links": [{ "label": "Manifest", "url": "https://manifest.build" }]
+  },
+  "job-remplace-ia-christophe-aulnette": {
+    "role": "Ex-PDG de Microsoft France, investisseur chez Seven2",
+    "links": [
+      { "label": "Son livre à la Fnac", "url": "https://www.fnac.com/a23311465/Christophe-Aulnette-Ma-carriere-mon-affaire" },
+      { "label": "Son livre sur Amazon", "url": "https://www.amazon.fr/dp/2489257013" },
+      { "label": "Son profil chez Wavestone", "url": "https://www.wavestone.com/en/people/christophe-aulnette/", "profile": true }
+    ]
+  },
+  "ia-bouleverse-recherche-laurent-daudet": {
+    "role": "Directeur exécutif de l'IA à l'ENS, cofondateur de LightOn",
+    "links": [{ "label": "LightOn", "url": "https://www.lighton.ai" }]
+  },
+  "entreprendre-ere-ia-vincent-godbert": {
+    "role": "Dirige l'accélérateur de startups Elevation",
+    "links": [{ "label": "LinkedIn", "url": "https://www.linkedin.com/in/vincentgodbert/", "profile": true }]
+  },
+  "comment-evaluer-ia-stephane-collot": {
+    "role": "Ex-Meta, a contribué aux modèles Llama",
+    "links": [
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/stephanecollot", "profile": true },
+      { "label": "VibeBob, son projet open source", "url": "https://github.com/stephanecollot/VibeBob" }
+    ]
+  },
+  "cout-ia-entreprise-benjamin-drighes": {
+    "role": "CTO IA et associé chez Galadrim",
+    "links": [{ "label": "Galadrim", "url": "https://galadrim.fr" }]
+  },
+  "ia-service-entreprises-thibault-fritsch": {
+    "role": "Fondateur de RobinHood, conseil IA pour PME et ETI",
+    "links": [{ "label": "Le site de son cabinet", "url": "https://robinswood.io/" }]
+  }
+}

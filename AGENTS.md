@@ -17,6 +17,7 @@ Each episode is one file in `content/<slug>.md`. The homepage list and the artic
 - YouTube link: add the slug to `app/youtube.tsx`. Without one, the page shows the cover and no player.
 - Platform links: `lib/platform-links.json` holds each episode's Spotify, Apple Podcasts and Deezer URL, so the "Écouter sur" buttons open the episode, not the show. Run `npm run platform-links` once the episode is on the platforms and commit the JSON. Spotify has no keyless API: the script only reads the latest episode, so run it before the next release. A missing link falls back to the show page.
 - On mobile, the homepage and episode pages show the platforms as a row of 4 colored tiles near the top (variant `buttons` of `PlatformLinks`). On the homepage they must stay above the fold on a 375×667 screen (Instagram/TikTok in-app browsers are even shorter): check it after any change to the hero: mobile visitors mostly arrive from the TikTok/Instagram bio link, and the goal is to send them to their listening app.
+- Guest links: `lib/guest-links.json` (slug → role + links) feeds the guest block under the intro and the `Person` in the JSON-LD (`profile: true` = `sameAs`). Add an entry for every guest episode, with URLs checked or given by the guest; never guess a LinkedIn profile. The links are followed on purpose (no `nofollow`): they are backlinks for the guest.
 - A guest is detected from `avec <Prénom Nom>` in the title (capitalized name; "avec un agent IA" is not a guest).
 
 ## SEO

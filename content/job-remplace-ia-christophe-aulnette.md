@@ -28,8 +28,6 @@ Christophe sort le 5 novembre son nouveau livre, « Ma carrière, mon affaire �
 - Faut-il éviter de dépendre d'un seul fournisseur d'IA comme Anthropic ?
 - Quelles compétences développer pour rester employable avec l'IA ?
 
-Pour précommander le livre : [FNAC](https://www.fnac.com/a23311465/Christophe-Aulnette-Ma-carriere-mon-affaire) · [Amazon](https://www.amazon.fr/dp/2489257013)
-
 Tous mes liens : [https://taap.it/guillaumegay](https://taap.it/guillaumegay)
 
 N'hésitez pas à mettre 5 étoiles au podcast si vous voulez le soutenir !

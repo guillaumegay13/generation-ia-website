@@ -13,7 +13,10 @@ import TopBar from "../../components/TopBar";
 import { playButtonClass, wrapClass } from "../../components/ui";
 import YouTubePlayer, { PlayEpisodeButton } from "../../components/YouTubePlayer";
 import { formatDate, formatDuration, getAllEpisodes, getEpisode, thumbnailOf, type Episode } from "@/lib/episodes";
+import GUEST_LINKS from "@/lib/guest-links.json";
 import { HOST_NAME, RSS_URL, SITE_NAME, SITE_URL, alternatesFor, jsonLd } from "@/lib/site";
+
+type GuestLinks = { role: string; links: { label: string; url: string; profile?: boolean }[] };
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -62,6 +65,8 @@ export default async function ArticlePage({ params }: Props) {
   const platforms = platformsFor(ep.slug, ep.youtubeId);
   const spotify = platforms.find((p) => p.name === "Spotify")!.url;
   const url = `${SITE_URL}/articles/${ep.slug}`;
+  const guest = (GUEST_LINKS as Record<string, GuestLinks | undefined>)[ep.slug];
+  const guestProfiles = guest?.links.filter((l) => l.profile).map((l) => l.url) ?? [];
   const host = { "@type": "Person", "@id": `${SITE_URL}/#host`, name: HOST_NAME };
   const structured = {
     "@context": "https://schema.org",
@@ -78,7 +83,7 @@ export default async function ArticlePage({ params }: Props) {
         image: ep.youtubeId ? thumbnailOf(ep, "maxres") : `${SITE_URL}/cover.jpg`,
         ...(ep.durationMin ? { timeRequired: `PT${ep.durationMin}M` } : {}),
         author: host,
-        ...(ep.guest ? { actor: [host, { "@type": "Person", name: ep.guest }] } : { actor: host }),
+        ...(ep.guest ? { actor: [host, { "@type": "Person", name: ep.guest, ...(guest ? { description: guest.role } : {}), ...(guestProfiles.length ? { sameAs: guestProfiles } : {}) }] } : { actor: host }),
         partOfSeries: { "@type": "PodcastSeries", "@id": `${SITE_URL}/#podcast`, name: SITE_NAME, url: SITE_URL, webFeed: RSS_URL },
         ...(ep.youtubeId
           ? {
@@ -142,6 +147,26 @@ export default async function ArticlePage({ params }: Props) {
             <div className="max-w-[65ch]">
               <Markdown source={ep.intro} className="mb-4 text-[17px] leading-[1.65] text-[#d9d9d9]" />
             </div>
+            {ep.guest && guest && (
+              <section className="mt-8 max-w-[65ch] rounded-xl bg-surface p-5">
+                <h2 className="text-xl font-bold">{ep.guest}</h2>
+                <p className="mt-0.5 text-[15px] text-subdued">{guest.role}</p>
+                <ul className="mt-3 space-y-2">
+                  {guest.links.map((l) => (
+                    <li key={l.url}>
+                      <a
+                        href={l.url}
+                        target="_blank"
+                        rel="noopener"
+                        className="text-accent underline decoration-accent/40 underline-offset-2 transition-colors hover:decoration-accent"
+                      >
+                        {l.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
             <NewsletterSignup source={`episode:${ep.slug}`} className="mt-8 max-w-[65ch]" />
 
             {ep.transcript && (

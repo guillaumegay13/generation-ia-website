@@ -26,10 +26,6 @@ Dans ce nouvel épisode de Génération IA, nous avons la chance de recevoir St�
 - Peut-on faire confiance aux benchmarks des modèles d'IA ?
 - Une IA peut-elle faire gagner de l'argent en bourse ?
 
-Suivez Stéphane sur LinkedIn : [https://www.linkedin.com/in/stephanecollot](https://www.linkedin.com/in/stephanecollot)
-
-Le projet VibeBob open source : [https://github.com/stephanecollot/VibeBob](https://github.com/stephanecollot/VibeBob)
-
 Tu as quelqu'un chose d'intéressant à partager sur l'IA générative ? Contacte moi : guillaume.gay@protonmail.com
 
 N'hésitez pas à mettre 5 étoiles au podcast si vous voulez le soutenir et avoir d'autres invités !
