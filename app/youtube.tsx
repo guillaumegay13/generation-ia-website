@@ -1,6 +1,7 @@
 // YouTube video link per episode (slug -> watch URL).
 // Single source of truth shared by the homepage list and article pages.
 export const YOUTUBE_LINKS: Record<string, string> = {
+  "francais-defie-meta-hugo-mercier": "https://youtu.be/W1o-6LA9DOw",
   "ia-sante-preventive-baptiste-debever": "https://youtu.be/oZPlkaAHW5A",
   "recommande-chatgpt-paul-vengeons": "https://youtu.be/qQOxMOP96lc",
   "ia-metier-developpeur-bruno-perez": "https://youtu.be/Sj2S1mF77zE",

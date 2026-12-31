@@ -1,4 +1,12 @@
 {
+  "francais-defie-meta-hugo-mercier": {
+    "role": "Cofondateur de Twin",
+    "links": [
+      { "label": "Twin, l'assistant IA dans WhatsApp", "url": "https://twin.so" },
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/hugomercier/", "profile": true },
+      { "label": "Rejoindre la bêta privée de Twin (invitation de Guillaume)", "url": "https://wa.me/16802197674?text=Envoyez+ce+message+pour+acc%C3%A9der+%C3%A0+la+b%C3%AAta+priv%C3%A9e+de+Twin%0ACode+d%E2%80%99invitation+%3A+624C927F" }
+    ]
+  },
   "ia-sante-preventive-baptiste-debever": {
     "role": "Cofondateur de Lucis",
     "links": [
